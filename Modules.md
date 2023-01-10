@@ -1,0 +1,35 @@
+Gyacomo's source files are organized using modules that contains structures and functions. These structures are separated mostly in a logical manner and allows to encapsulate variables and routines.
+
+The modules are
+
+* advance_field
+* array
+* basic
+* calculus
+* closure
+* coeff
+* collision
+* diagnostic_par
+* fields
+* fourier
+* geometry
+* ghosts
+* grid
+* initial_par
+* lag_interp
+* miller
+* model
+* moments_eq_rhs
+* nonlinear
+* numerics
+* nparallel
+* prec_const
+* processing
+* restarts
+* time_integration
+* utility
+
+Unused
+
+* species
+* numerical_experiments
