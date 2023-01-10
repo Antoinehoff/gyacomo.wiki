@@ -26,7 +26,7 @@ The modules are
 * prec_const
 * processing
 * restarts
-* time_integration
+* [time_integration](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/time_integration)
 * utility
 
 Unused
