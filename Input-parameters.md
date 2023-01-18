@@ -4,7 +4,7 @@ We class them by module. For each species dependent parameter, we write them wit
 
 #### Basic
 
-The `BASIC` namelist parameters mostly set conditions to stop the simulation.
+The `BASIC` namelist sets conditions to stop the simulation.
 
 * `nrun` (integer)- the maximal number of time integration steps. `GYACOMO` stops once nrun is reached
 * `dt` (float)- the size of the time steps
@@ -13,7 +13,7 @@ The `BASIC` namelist parameters mostly set conditions to stop the simulation.
 
 #### Grid
 
-the `GRID` namelist parameters sets the resolution in all spatial and velocity dimensions.
+the `GRID` namelist sets the resolution in all spatial and velocity dimensions.
 
 * `pmaxa` (integer)- the maximal degree of the Hermite representation for species a. Note that the number of Hermite modes is given by `pmaxa`+1.
 * `jmaxa` (integer)- the maximal degree of the Laguerre representation for species a. Note that the number of Laguerre modes is given by `jmaxa`+1.
@@ -29,7 +29,7 @@ the `GRID` namelist parameters sets the resolution in all spatial and velocity d
 
 #### Geometry
 
-The `GEOMETRY` namelist parameters includes all the magnetic equilibrium settings.
+The `GEOMETRY` namelist includes all the magnetic equilibrium settings.
 
 * `geom` (string)- the equilibrium magnetic field model. For now, geom can be 'Z-pinch', 's-alpha' or 'miller'. The 'Z-pinch' geometry can be used in 2D (`Nz=1`) or in 3D (`Nz>3)`.
 * `q0 (`float)- the safety factor for s-alpha or Miller geometry.
@@ -42,7 +42,54 @@ The `GEOMETRY` namelist parameters includes all the magnetic equilibrium setting
 
 #### OUTPUT_PAR
 
+The `OUTPUT_PAR` namelist contains all the parameters that set the output (fields and frequency).
+
+* `nsave_0d` (integer)- period of output in number of steps of the 0D fields. 0D fields are the time traces (heat flux, particle flux)
+* `nsave_1d` (integer)- period of output in number of steps of the 1D fields. There is currently no 1D output.
+* `nsave_2d` (integer)- period of output in number of steps of the 2D fields. There is currently no 2D output.
+* `nsave_3d` (integer)- period of output in number of steps of the 3D fields. 3D fields are phi, psi, densities, temperatures.
+* `nsave_5d` (integer)- period of output in number of steps of the 5D fields. 5D fields are the moments. _By extension, this parameter sets the frequency of checkpoint save since a restart uses the last moments snapshot._
+* `write_doubleprecision` (logical)- set the floating point precision of the output. It has been observed that double precision output is faster than single precision on Marconi (somehow futils related...).
+* `write_gamma` (logical)- to compute and output the particle flux.
+* `write_hf` (logical)- to compute and output the heat flux.
+* `write_phi` (logical)- to output the electrostatic potential.
+* `write_Na00` (logical)- to output the first gyromoment, i.e. the gyrodensity.
+* `write_Napj` (logical)- to output all gyromoments.
+* `write_Sapj` (logical)- to output the nonlinear terms for all gyromoment equations.
+* `write_dens` (logical)- to compute and output the particle density.
+* `write_temp` (logical)- to compute and output the particle temperature.
+* `job2load` (integer)- the ID of the previous results to load. If `job2load=-1`, the simulation will start from the planned initialization. Otherwise, the program will look for an output called `outputs_XX.h5` with `XX` the double digit version of the parameter job2load (e.g. j`ob2load=1`, `XX=01`) and load the last moments snapshot as an initial condition.
+
 #### MODEL_PAR
+
+The `MODEL_PAR` namelist assembles the parameters related to the physical model in use.
+
+* `CLOS` (integer)- sets the closure model to apply. \
+  `CLOS=0` corresponds to zero truncation for all moments with either p or j larger than `pmax` or `jmax`, respectively. \
+  `CLOS=1` applies a slightly different closure that truncates moments with a velocity degree (d=p+2j) that is higher than the maximal degree where all moments are presents, e.g. for a set (P,J)=(2,1), the maximal degree is D=2 because not all D=3 moments are present in the (2,1) set, e.g. (3,0). This closure is born from a symmetry argument but does not seem to improve results.
+* `NL_CLOS` (integer)- sets the upper bound Nmax on the sum over n in the nonlinear term of the moment hierarchy. \
+  `NL_CLOS>=0` sets Nmax = min(NL_CLOS,J-j) for the term Sapj.\
+  `NL_CLOS=-1` sets Nmax = J-j all the time.\
+  It is recommended to start all nonlinear simulations with `NL_CLOS = 0` and increase it once a steady state is reached. Higher `NL_CLOS` imply higher frequency dynamics which can be hard to resolve and can create numerical instabilities.
+* `LINEARITY` (string)- set if the model is linear or nonlinear. 'linear' to solve the linear initial value problem. 'nonlinear' to run a nonlinear simulation.
+* `KIN_E` (logical)- set the electron model. 'true' for kinetic electrons. 'false' for adiabatic electrons.
+* `mu_x` (float)- numerical diffusion coefficient in the x dimension. This coefficient is normalized by (1/kxmax)^N_HD (see `diff_kx_coeff` variable in the `GRID` module).
+* `mu_y` (float)- numerical diffusion coefficient in the y dimension. This coefficient is normalized by (1/kymax)^N_HD (see `diff_ky_coeff` variable in the `GRID` module).
+* `N_HD` (integer)- order of the xy numerical diffusion. We recommend using (`N_HD = 4`).
+* `mu_z` (float)- numerical diffusion coefficient in the z dimension. This coefficient is normalized by (dz/2)^4. The order of the z numerical diffusion is 4.
+* `mu_p` (float)- numerical diffusion coefficient in the Hermite modes. This diffusion is a simple -p^4 Napj with a normalization (1/pmax)^4. We do not use it generally since collision already helps. Another method is do derive d^4/dv^4 f in Hermite moments which gives a more sophisticated version for the Hermite diffusion. It is implemented in `moment_eq_rhs.F90` but commented since not used.
+* `mu_j` (float)- numerical diffusion coefficient in the Laguerre modes. This diffusion is a simple -j^4 Napj with a normalization (1/jmax)^4. We do not use it generally since collision already helps dissipating the energy in velocity space.
+* `nu` (float)- collision frequency parameter. The normalization is different from GS2 and GENE. Here nu=1 is nu=0.49 in the cited GK codes.
+* `tau_a` (float)- normalized temperature tau_a= T_a/T_ref.
+* `sigma_a` (float)- normalized mass ratio sigma_a = m_a/m_ref.
+* `q_a` (float)- charge number.
+* `K_Na` (float)- background density gradient level K_Na = L_ref/L_Na. (omn in GENE)
+* `K_Ta` (float)- background temperature gradient level K_Ta = L_ref/L_Ta. (omt in GENE)
+* `GradB` (float)- magnetic field gradient strength GradB = L_ref/L_gradB.
+* `CurvB` (float)- magnetic field curvature CurvB = L_ref/L_curvB.
+* `lambdaD` (float)- Debye length. (not tested)
+
+#### COLLISION_PAR
 
 #### COLLISION_PAR
 
