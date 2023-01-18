@@ -1,5 +1,9 @@
 This is the home page of the GYACOMO code wiki. This wiki is at its earliest stage but will be filled in order to eventually become a documentation and user guide.
 
+[Input parameters](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
+
 You can find a page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
 
 A [list of the modules](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-module-list) used in GYACOMO is also available and documentation pages per module is written progressively.
+
+[[_TOC_]]
