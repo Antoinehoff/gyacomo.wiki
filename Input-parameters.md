@@ -4,7 +4,7 @@ We class them by module. For each species dependent parameter, we write them wit
 
 #### Basic
 
-The `BASIC` namelist sets conditions to stop the simulation.
+The `BASIC` namelist sets conditions to stop the simulation. It is read in the `basic` module (`basic_mod.F90`).
 
 * `nrun` (integer)- the maximal number of time integration steps. `GYACOMO` stops once nrun is reached
 * `dt` (float)- the size of the time steps
@@ -13,7 +13,7 @@ The `BASIC` namelist sets conditions to stop the simulation.
 
 #### Grid
 
-the `GRID` namelist sets the resolution in all spatial and velocity dimensions.
+the `GRID` namelist sets the resolution in all spatial and velocity dimensions. It is read in the `grid` module (`grid_mod.F90`).
 
 * `pmaxa` (integer)- the maximal degree of the Hermite representation for species a. Note that the number of Hermite modes is given by `pmaxa`+1.
 * `jmaxa` (integer)- the maximal degree of the Laguerre representation for species a. Note that the number of Laguerre modes is given by `jmaxa`+1.
@@ -29,7 +29,7 @@ the `GRID` namelist sets the resolution in all spatial and velocity dimensions.
 
 #### Geometry
 
-The `GEOMETRY` namelist includes all the magnetic equilibrium settings.
+The `GEOMETRY` namelist includes all the magnetic equilibrium settings. It is read in the `geometry` module (g`eometry_mod.F90`).
 
 * `geom` (string)- the equilibrium magnetic field model. For now, geom can be 'Z-pinch', 's-alpha' or 'miller'. The 'Z-pinch' geometry can be used in 2D (`Nz=1`) or in 3D (`Nz>3)`.
 * `q0 (`float)- the safety factor for s-alpha or Miller geometry.
@@ -42,7 +42,7 @@ The `GEOMETRY` namelist includes all the magnetic equilibrium settings.
 
 #### OUTPUT_PAR
 
-The `OUTPUT_PAR` namelist contains all the parameters that set the output (fields and frequency).
+The `OUTPUT_PAR` namelist contains all the parameters that set the output (fields and frequency). It is read in the `diagnostics_par` module (`diagnostics_par_mod.F90`).
 
 * `nsave_0d` (integer)- period of output in number of steps of the 0D fields. 0D fields are the time traces (heat flux, particle flux)
 * `nsave_1d` (integer)- period of output in number of steps of the 1D fields. There is currently no 1D output.
@@ -62,7 +62,7 @@ The `OUTPUT_PAR` namelist contains all the parameters that set the output (field
 
 #### MODEL_PAR
 
-The `MODEL_PAR` namelist assembles the parameters related to the physical model in use.
+The `MODEL_PAR` namelist assembles the parameters related to the physical model in use. It is read in the `model` module (`model_mod.F90)`.
 
 * `CLOS` (integer)- sets the closure model to apply. \
   `CLOS=0` corresponds to zero truncation for all moments with either p or j larger than `pmax` or `jmax`, respectively. \
@@ -91,8 +91,43 @@ The `MODEL_PAR` namelist assembles the parameters related to the physical model 
 
 #### COLLISION_PAR
 
-#### COLLISION_PAR
+COLLISION_PAR contains the parameters related to the collision model. It is read in the `collision` module (`collision_mod.F90`).
+
+* `collision_model` (string)- sets the linear collision model that will be used.\
+  'LB' sets the Lenhard-Bernstein model. (computed on the fly, only second order velocity diffusion)\
+  'DG' sets the Dougherty model. (computed on the fly, second order diffusion + conservation of  mass, momentum, and energy. GK corrections available)\
+  'SG' sets the Sugama model. (a precomputed matrix is required.)
+
+  'LR' sets the Lorentz/pitch-angle model. (needs a precomputed matrix)\
+  'LD' sets the Landau/full-Coulomb model. (needs a precomputed matrix)\
+  'none' runs a collisionless simulation.
+* `gyrokin_CO` (logical)- turns on or off gyrokinetic effects in the collision model.
+* `interspecies` (logical)- turns on or off interpecies collisions (effective on Sugama and Coulomb operators only).
+* `mat_file` (string)- path that leads to the precomputed matrix required for all advanced collision operators. This matrix must be computed by the program `COSOlver` (Frei et al.).
+* `collision_kcut` (float)- Low pass filter to avoid using high frequency GK collision matrices that are not converged. Mostly useful for GK Coulomb matrices since their convergence is costly for large k. For a k>`collision_kcut`, the matrix at k=kcut is used. Note: setting `collision_kcut=0` is the DK limit of the GK operators and is equivalent to set `gyrokin_CO=false`.
 
 #### INITIAL_CON
 
+`INTIAL_CON` regroups the settings related to the initialization. It is read in the `inital_par` module (`inital_par_mod.F90`).
+
+* INIT_OPT (string)- option of the initialization.\
+  'phi' initializes a noise in the electrostatic field and then evolve the moments according to this initial value. This method is probably the surest since it involves a fluctuation in the particle moments and not in the gyromoments.\
+  'mom00' initializes the gyrocenter densities (Na00 only).\
+  'allmom' intializes a noise in all gyromoments (not recommended).\
+  'ppj' initializes a power law in the electrostatic potential (inspired from GENE). May be faster to reach nonlinear saturation.
+* `ACT_ON_MODE` (string)- option to activate numerical experiments that we will not detail here since  they are meant for beta testing.
+* `init_background` (float)- background value for the noise initialization.
+* `init_noiselvl` (float)- fluctuation of the noise.
+* `iseed` (float)- seed for reproductibility of the initial noise.
+
 #### TIME_INTEGRATION_PAR
+
+`TIME_INTEGRATION_PAR` contains the parameters related to the numerical scheme used for time integration. It is read in the `time_integration` module (`time_integration_mod.F90`).
+
+* `numerical_scheme` (string)- Sets the numerical scheme for time integration. Currently the following scheme are implemented:\
+  'RK2' for classical Runge-Kutta order 2.\
+  'SSPx_RK2' for strong stability preserving Runge-Kutta order 2 (see [Gkeyll](https://gkeyll.readthedocs.io/en/latest/dev/ssp-rk.html)).\
+  'RK3' for classical Runge-Kutta order 3.\
+  'SSPx_RK3'for strong stability preserving Runge-Kutta order 3 (see [Gkeyll](https://gkeyll.readthedocs.io/en/latest/dev/ssp-rk.html)).\
+  'RK4' for classical Runge-Kutta order 4. (Usually the best compromise between stability and accuracy)\
+  'DOPRI5' for [Dormand-Prince ](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method)order 5.
