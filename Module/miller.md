@@ -1,0 +1,2 @@
+The miller module is an adaptation of the miller module from GENE (Jenko et al. 2000) and contains a routine to compute the geometry coefficient for the Miller geometry.
+This routine is called by the module geometry only.
