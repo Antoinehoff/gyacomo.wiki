@@ -17,7 +17,7 @@ The modules are
 * grid
 * initial_par
 * lag_interp
-* miller
+* [miller](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/miller)
 * model
 * moments_eq_rhs
 * nonlinear
