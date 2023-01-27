@@ -3,7 +3,7 @@ Gyacomo's source files are organized using modules that contains structures and 
 The modules are
 
 * [advance_field](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/advance_field-module)
-* array
+* [array](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/array)
 * basic
 * calculus
 * closure
