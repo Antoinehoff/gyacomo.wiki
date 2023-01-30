@@ -6,4 +6,4 @@ You can find a page about the initialization available [here](https://gitlab.epf
 
 A [list of the modules](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-module-list) used in GYACOMO is also available and documentation pages per module is written progressively.
 
-[[_TOC_]]
+In this wiki, we denote by WIP (work in progress) any feature that are currently under development.
