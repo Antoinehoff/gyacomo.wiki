@@ -16,7 +16,7 @@ The following tables are set by the `set_ikx_zBC_map` and stored in the `ikx_zBC
 | ky = 2dky | 3 | 4 | x | x | 1 | 2 |
 | ky = 3dky | 4 | x | x | x | 2 | 3 |
 
-#### Periodic connection map BC of the LEFT boundary (z=-pi\*Npol)
+#### Periodic connection map BC of the LEFT boundary ($`z=-\pi N_{pol}`$)
 
 |  | kx = 0 | kx = 0.1 | kx = 0.2 | kx = 0.3 | kx = -0.2 | kx = -0.1 |
 |--|--------|----------|----------|----------|-----------|-----------|
