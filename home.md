@@ -1,9 +1,16 @@
 This is the home page of the GYACOMO code wiki. This wiki is at its earliest stage but will be filled in order to eventually become a documentation and user guide.
 
-The list of [Input parameters.](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
+#### Table of content
 
-You can find a page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
+- A list of [Input parameters.](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
 
-A [list of the modules](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-module-list) used in GYACOMO is also available and documentation pages per module is written progressively.
+- A page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization). 
 
-In this wiki, we denote by WIP (work in progress) any feature that is currently under development.
+- A [list of the modules](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-module-list) used in GYACOMO is also available and documentation pages per module is written progressively.
+
+- A [page about parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
+
+
+#### Writing convention
+
+In this wiki, we denote by WIP (work in progress) any feature that is currently under development. 
