@@ -34,7 +34,7 @@ The following tables are set by the `set_ikx_zBC_map` and stored in the `ikx_zBC
 | ky = 2dky | 1 | 2 | 3 | 4 | 5 | 6 |
 | ky = 3dky | 1 | 2 | 3 | 4 | 5 | 6 |
 
-#### Disconnected connection map BC of the LEFT/RIGHT boundary (<span dir="">`$$`</span> `z = \\pm \\pi \* <span dir="">N\_</span>{pol} <span dir="">$$</span>`)
+#### Disconnected connection map BC of the LEFT/RIGHT boundary (z=+/-pi\*Npol)
 
 |  | kx = 0 | kx = 0.1 | kx = 0.2 | kx = 0.3 | kx = -0.2 | kx = -0.1 |
 |--|--------|----------|----------|----------|-----------|-----------|
