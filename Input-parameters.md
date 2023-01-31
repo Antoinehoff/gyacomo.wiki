@@ -29,7 +29,7 @@ the `GRID` namelist sets the resolution in all spatial and velocity dimensions. 
 
 #### Geometry
 
-The `GEOMETRY` namelist includes all the magnetic equilibrium settings. It is read in the `geometry` module (g`eometry_mod.F90`).
+The `GEOMETRY` namelist includes all the magnetic equilibrium settings. It is read in the [`geometry` module ](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/geometry)(`geometry_mod.F90`).
 
 * `geom` (string)- the equilibrium magnetic field model. For now, geom can be 'Z-pinch', 's-alpha' or 'miller'. The 'Z-pinch' geometry can be used in 2D (`Nz=1`) or in 3D (`Nz>3)`.
 * `q0 (`float)- the safety factor for s-alpha or Miller geometry.
@@ -95,7 +95,7 @@ COLLISION_PAR contains the parameters related to the collision model. It is read
 
 * `collision_model` (string)- sets the linear collision model that will be used.\
   'LB' sets the Lenhard-Bernstein model. (computed on the fly, only second order velocity diffusion)\
-  'DG' sets the Dougherty model. (computed on the fly, second order diffusion + conservation of  mass, momentum, and energy. GK corrections available)\
+  'DG' sets the Dougherty model. (computed on the fly, second order diffusion + conservation of mass, momentum, and energy. GK corrections available)\
   'SG' sets the Sugama model. (a precomputed matrix is required.)
 
   'LR' sets the Lorentz/pitch-angle model. (needs a precomputed matrix)\
@@ -115,14 +115,14 @@ COLLISION_PAR contains the parameters related to the collision model. It is read
   'mom00' initializes the gyrocenter densities (Na00 only).\
   'allmom' intializes a noise in all gyromoments (not recommended).\
   'ppj' initializes a power law in the electrostatic potential (inspired from GENE). May be faster to reach nonlinear saturation.
-* `ACT_ON_MODE` (string)- option to activate numerical experiments that we will not detail here since  they are meant for beta testing.
+* `ACT_ON_MODE` (string)- option to activate numerical experiments that we will not detail here since they are meant for beta testing.
 * `init_background` (float)- background value for the noise initialization.
 * `init_noiselvl` (float)- fluctuation of the noise.
 * `iseed` (float)- seed for reproductibility of the initial noise.
 
 #### TIME_INTEGRATION_PAR
 
-`TIME_INTEGRATION_PAR` contains the parameters related to the numerical scheme used for time integration. It is read in the `time_integration` module (`time_integration_mod.F90`).
+`TIME_INTEGRATION_PAR` contains the parameters related to the numerical scheme used for time integration. It is read in the [`time_integration` module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/time_integration) (`time_integration_mod.F90`).
 
 * `numerical_scheme` (string)- Sets the numerical scheme for time integration. Currently the following scheme are implemented:\
   'RK2' for classical Runge-Kutta order 2.\
