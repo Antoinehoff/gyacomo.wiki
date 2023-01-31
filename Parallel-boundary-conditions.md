@@ -7,9 +7,13 @@ Based on the value of the input parameter`parallel_bc` (see [geometry module](ht
 
 The following tables are set by the `set_ikx_zBC_map` and stored in the `ikx_zBC_L` and `ikx_zBC_R` tables.
 
-#### Dirichlet connection map BC of the RIGHT boundary 
+#### Dirichlet connection map BC of the RIGHT boundary
 
-\`<span dir="">$</span> z = \\pm \\pi \* <span dir="">N\_</span>{pol} <span dir="">$</span>\`
+$<span dir="">$</span> 
+
+z = \\pm \\pi \* <span dir="">N\_</span>{pol} 
+
+<span dir="">$</span>$
 
 |  | kx = 0 | kx = 0.1 | kx = 0.2 | kx = 0.3 | kx = -0.2 | kx = -0.1 |
 |--|--------|----------|----------|----------|-----------|-----------|
