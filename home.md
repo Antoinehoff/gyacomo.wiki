@@ -1,5 +1,10 @@
 This is the home page of the GYACOMO code wiki. This wiki is at its earliest stage but will be filled in order to eventually become a documentation and user guide.
 
+#### General informations
+The source code is located in the `src` directory.
+The `local` directory contains `dirs.inc` and `make.inc` that contains contextual information (directories, location of libraries etc.) for the `Makefile` to work.
+The `matlab` directory serves as a personal archive and storage for post-processing scripts and is not the object of this wiki.
+
 #### Table of content
 
 - A list of [Input parameters.](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
