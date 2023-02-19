@@ -20,6 +20,7 @@ The epilogue has two steps:
 At the end of the program, the [ppexit subroutine](Modules/ppexit) is called to exit the parallel environment.
 
 <details><summary>Variables and external calls</summary>
+The following variables are used in this routine
 - my_id: the ID of the current process in the parallel environment.
 - t_init_diag_0, t_init_diag_1: variables used to measure the time of initial diagnostics.
 - start: the start time of the program as measured by the cpu_time subroutine.
