@@ -15,31 +15,6 @@ The main loop is the core of the program. It consists of a time integration loop
 ### Epilogue
 The epilogue has two steps:
 
-1. Perform final diagnostics by calling the diagnose subroutine with an argument of -1 to indicate that the final diagnostics are being performed.
+1. Perform final diagnostics by calling the [diagnose subroutine](Modules/diagnose) with an argument of -1 to indicate that the final diagnostics are being performed.
 2. End the run by calling the endrun subroutine.
 At the end of the program, the [ppexit subroutine](Modules/ppexit) is called to exit the parallel environment.
-
-<details><summary>Variables and external calls</summary>
-The following variables are used in this routine
-- my_id: the ID of the current process in the parallel environment.
-- t_init_diag_0, t_init_diag_1: variables used to measure the time of initial diagnostics.
-- start: the start time of the program as measured by the cpu_time subroutine.
-- step, cstep: variables used to keep track of the current step in the main loop.
-- time: the current time of the system.
-- dt: the time step used in the simulation.
-- nlend: a logical variable that indicates whether the program should exit the main loop.
-- t0_step, t1_step, tc_step: variables used to measure the time of each step in the main loop.
-
-The control subroutine calls several external subroutines:
-- ppinit: initializes the parallel environment.
-- daytim: prints the current date and time.
-- basic_data: loads basic data specific to the simulation.
-- readinputs: reads input parameters from an input file.
-- auxval: calculates auxiliary values such as allocating arrays and setting the grid.
-- inital: creates the initial state of the system.
-- diagnose: performs diagnostics on the current state of the system.
-- stepon: advances the simulation by one time step.
-- tesend: sends data between processes in the parallel environment.
-- endrun: performs cleanup tasks at the end of the program.
-- ppexit: exits the parallel environment.
-</details>
