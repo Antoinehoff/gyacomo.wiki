@@ -6,9 +6,8 @@ The modules are
 * [array](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/array)
 * [basic](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/basic)
 * [calculus](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/calculus)
-* * [closure](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/closure)
-
-* coeff
+* [closure](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/closure)
+* [coeff](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/coeff)
 * collision
 * diagnostic_par
 * fields
