@@ -4,7 +4,7 @@ The modules are
 
 * [advance_field](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/advance_field-module)
 * [array](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/array)
-* [auxval](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/array)
+* [auxval](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/auxval)
 * [basic](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/basic)
 * [calculus](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/calculus)
 * [closure](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/closure)
