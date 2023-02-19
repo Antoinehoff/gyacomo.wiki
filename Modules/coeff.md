@@ -2,7 +2,7 @@ This module contains routines to compute normalization coefficients and velocity
 
 Public Functions
 `FUNCTION ALL2L(n, k, s, m) RESULT(XOUT)`
-Computes the associated-Laguerre/Laguerre to Laguerre basis transformation coefficient `$\overline{d}^{|m|}_{nkf}$`, defined as:
+Computes the associated-Laguerre/Laguerre to Laguerre basis transformation coefficient $`\overline{d}^{|m|}_{nkf}`$, defined as:
 
 `$$ \overline{d}^{|m|}{nkf} = \sum{n_1 = 0}^n \sum_{k_1 =0}^k \sum_{f_1=0}^f L_{kk_1}^{-1/2} L_{nn_1}^{|m|-1/2} L_{f f_1}^{-1/2} (n_1 + k_1 + f_1)!. $$`
 
