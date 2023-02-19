@@ -13,13 +13,13 @@ Input Parameters:
 Output:
 `XOUT: TYPE(FM)`, the coefficient value
 `FUNCTION Lpjl(p, j, l) RESULT(XOUT)`
-Computes the associated Laguerre series coefficient `$L_{jl}^p$`, defined as:
+Computes the associated Laguerre series coefficient $`L_{jl}^p`$, defined as:
 
-$$` L_{jl}^{p} = \frac{(-1)^l (p + j + 1/2)!}{(j - l)!(l +p + 1/2 )! l!}, `$$
+$`  L_{jl}^{p}  = \frac{(-1)^l (p + j + 1/2)!}{(j - l)!(l +p + 1/2 )! l!}, `$
 
 such that:
 
-$$` L^{p+1/2}j(x) = \sum{l=0}^j L^p_{jl} x^l. `$$
+$` L^{p+1/2}_j(x) = \sum_{l=0}^j L^p_{jl} x^l`$
 
 Input Parameters:
 `p: real(dp)`, order of the associated Laguerre polynomial
