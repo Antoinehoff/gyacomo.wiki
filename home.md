@@ -9,7 +9,7 @@ The `matlab` directory serves as a personal archive and storage for post-process
 
 - A list of [Input parameters.](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
 - A page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
-- A [list of the modules](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-module-list) used in GYACOMO is also available and documentation pages per module is written progressively.
+- A [list of the sources](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-source) used in GYACOMO is also available and documentation pages per module is written progressively.
 - A [page about parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
 
 #### Writing convention
