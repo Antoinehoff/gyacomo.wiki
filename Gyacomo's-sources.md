@@ -7,6 +7,7 @@ The source files are
 * [auxval](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/auxval)
 * [basic](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/basic)
 * [calculus](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/calculus)
+* [control](Modules/control)
 * [closure](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/closure)
 * [coeff](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/coeff)
 * [collision](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/collision)
