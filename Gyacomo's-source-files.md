@@ -1,6 +1,6 @@
 Gyacomo's source files are organized using modules that contains structures and functions. These structures are separated mostly in a logical manner and allows to encapsulate variables and routines.
 
-The modules are
+The source files are
 
 * [advance_field](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/advance_field-module)
 * [array](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/array)
