@@ -1,11 +1,17 @@
 Here, we list the changes that should be done in order to improve GYACOMO
+
 ### Physical fidelity improvements
-- [ ] Add and benchmark pressure effects (e.g. alpha not 0 in s-alpha)
-- [ ] Add rhostar effects
+
+* [ ] Add and benchmark pressure effects (e.g. alpha not 0 in s-alpha)
+* [ ] Add rhostar effects
+
 ### Performance improvements
-- [ ] Allow for the evolution of only one ky mode in linear simulations
-- [ ] Test different ways of antialiasing (e.g. GENE and phase shift) to solve the number of Fourier modes provided (and not 2/3)
-- [ ] Single precision mode
+
+* [ ] Allow for the evolution of only one ky mode in linear simulations
+* [ ] Test different ways of antialiasing (e.g. GENE and phase shift) to solve the number of Fourier modes provided (and not 2/3)
+* [ ] Single precision mode
+
 ### Programming design improvements
-- [ ] Move time related variables from the `basic` module to the `time_integration` module.
-- [ ] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision` etc.
+
+* [ ] Move time related variables from the `basic` module to the `time_integration` module.
+* [ ] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision`, `ghosts`
