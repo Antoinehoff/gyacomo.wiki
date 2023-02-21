@@ -5,8 +5,8 @@ This module provides the routines necessary for initializing data arrays, alloca
 The following functions are available in this module:
 
 - `init_grid_distr_and_plans(Nx, Ny)`: This function initializes the arrays used in Fourier Transforms, allocates space for them, and creates plans for the forward and backward FFT. The input parameters Nx and Ny define the size of the arrays in x and y directions.
-- `poisson_bracket_and_sum(F\\\_, G\\\_,sum_real\\\_)`: This function computes the Poisson bracket of the input fields F and G in Fourier space using convolution theorem and sums the result in real space.
-- `convolve_and_add(f\\\_, g\\\_, h\\\_)`: This function computes the convolution of input fields f and g, sums the result to the input field h, and returns the result in h.
+- `poisson_bracket_and_sum(F, G,sum_real)`: This function computes the Poisson bracket of the input fields F and G in Fourier space using convolution theorem and sums the result in real space in sum_real.
+- `convolve_and_add(f, g, h)`: This function computes the convolution of input fields f and g, sums the result to the input field h, and returns the result in h.
 - `finalize_plans()`: This function cleans up the plans and deallocates the data arrays.
 
 #### Data Types
