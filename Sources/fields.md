@@ -1,0 +1,6 @@
+This module defines several arrays that are expressed in the mathematical formulation of the gyromoment hierarchy. Here's a breakdown of what each array represents:
+- `moments_e` and `moments_i`: These are arrays of complex numbers that represent the Hermite-Laguerre-Moments. These moments are the coefficients of the decomposition of the gyrokinetic distribution fonction on the Hermite-Laguerre polynomial basis in the velocity space. The dimensions of these arrays correspond to different variables: p represents the Hermite degree, j represents the Laguerre degree, kx and ky represent the x and y Fourier modes, z represents the parallel plane, and updatetlevel is an integer used to keep track of the time-integration substeps.
+- `phi`: This is an array of complex numbers that represents the electrostatic potential. The dimensions of this array are kx, ky, and z.
+- `psi`: This is an array of complex numbers that represents the electromagnetic potential. The dimensions of this array are kx, ky, and z.
+
+The module use the [prec_const module](Sources/prec_const) for the `dp` variables that encodes the precision of the arrays (double or single).
