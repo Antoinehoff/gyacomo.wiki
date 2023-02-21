@@ -16,5 +16,5 @@ The main loop is the core of the program. It consists of a time integration loop
 The epilogue has two steps:
 
 1. Perform final diagnostics by calling the [diagnose subroutine](Modules/diagnose) with an argument of -1 to indicate that the final diagnostics are being performed.
-2. End the run by calling the endrun subroutine.
+2. End the run by calling the [endrun subroutine](Modules/endrun).
 At the end of the program, the [ppexit subroutine](Modules/ppexit) is called to exit the parallel environment.
