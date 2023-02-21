@@ -1,10 +1,10 @@
 The auxval subroutine sets auxiliary values at the beginning of a simulation.
 In more details, it performs the following actions:
 
-- Determines the distribution of the ky-grid depending on whether the simulation is linear or nonlinear. If it is nonlinear, the subroutine calls the `init_grid_distr_and_plans` routine from the [fourier module](Modules/fourier) that uses FFTW MPI routines to initialize the ky-grid parallelization. If it is linear, the subroutine calls the init_1Dgrid_distr routine to set up a manual, even-distributed y-grid distribution.
-- Calls various subroutines to initialize the other grids , including `set_pgrid`, `set_jgrid`, `set_kxgrid`, `set_kygrid`, and `set_zgrid`. These subroutines set up the Hermite (`$v_\parallel$`), Laguerre (`$\mu$`), radial (`$k_x$`), binormal (`$k_y$`), and field-aligned (`$z$`) discrete grids, respectively (see [grid module](Modules/grid)).
-- Calls the [memory subroutine](Modules/memory) to allocate memory for the global arrays used in the simulation.
-- Calls the `init_parallel_var` subroutine from the [parallel module](Modules/parallel) to initialize the MPI parallel environment.
-- Calls the `eval_magnetic_geometry` subroutine from the [geometry module](Modules/geometry) to precompute the metric, Jacobian and magnetic gradients.
-- Calls the `compute_lin_coeff`, `evaluate_kernels` and `evaluate_EM_op` subroutines from the [numerics module](Modules/numerics) to precompute the coefficients used in the [RHS computation](Modules/moments_eq_rhs), the kernels and the inverse of the Poisson and Ampere operators used in [solve_EM_fields](Modules/solve_EM_fields).
-- If the simulation is nonlinear, the `build_dnjs_table` subroutine from the [coeff module](Modules/coeff) is called to precompute the Laguerre non-linear product coefficients.
+- Determines the distribution of the ky-grid depending on whether the simulation is linear or nonlinear. If it is nonlinear, the subroutine calls the `init_grid_distr_and_plans` routine from the [fourier module](Sources/fourier) that uses FFTW MPI routines to initialize the ky-grid parallelization. If it is linear, the subroutine calls the init_1Dgrid_distr routine to set up a manual, even-distributed y-grid distribution.
+- Calls various subroutines to initialize the other grids , including `set_pgrid`, `set_jgrid`, `set_kxgrid`, `set_kygrid`, and `set_zgrid`. These subroutines set up the Hermite (`$v_\parallel$`), Laguerre (`$\mu$`), radial (`$k_x$`), binormal (`$k_y$`), and field-aligned (`$z$`) discrete grids, respectively (see [grid module](Sources/grid)).
+- Calls the [memory subroutine](Sources/memory) to allocate memory for the global arrays used in the simulation.
+- Calls the `init_parallel_var` subroutine from the [parallel module](Sources/parallel) to initialize the MPI parallel environment.
+- Calls the `eval_magnetic_geometry` subroutine from the [geometry module](Sources/geometry) to precompute the metric, Jacobian and magnetic gradients.
+- Calls the `compute_lin_coeff`, `evaluate_kernels` and `evaluate_EM_op` subroutines from the [numerics module](Sources/numerics) to precompute the coefficients used in the [RHS computation](Sources/moments_eq_rhs), the kernels and the inverse of the Poisson and Ampere operators used in [solve_EM_fields](Sources/solve_EM_fields).
+- If the simulation is nonlinear, the `build_dnjs_table` subroutine from the [coeff module](Sources/coeff) is called to precompute the Laguerre non-linear product coefficients.

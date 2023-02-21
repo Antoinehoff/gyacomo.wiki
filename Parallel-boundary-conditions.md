@@ -1,4 +1,4 @@
-Based on the value of the input parameter`parallel_bc` (see [geometry module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Modules/geometry)), GYACOMO sets the following parallel boundary condition for the shifted radial modes ($`k_{x,shift}=k_x + 2\pi k_y \hat s N_{pol}`$) 
+Based on the value of the input parameter`parallel_bc` (see [geometry module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/geometry)), GYACOMO sets the following parallel boundary condition for the shifted radial modes ($`k_{x,shift}=k_x + 2\pi k_y \hat s N_{pol}`$) 
 modes at the end of the parallel domain 
 ($`z=\pm2\pi N_{pol}`$)
 

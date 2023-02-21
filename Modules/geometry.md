@@ -14,7 +14,7 @@
 
 #### Overview
 
-The `geometry` module provides functionality for computing geometrical quantities and is adapted from B.J.Frei's MOLIX code (2021). The module uses several other modules such as `prec_const`, `model`, `grid`, `array`, `fields`, `basic`, `calculus`, and `miller`.
+The `geometry` module provides functionality for computing geometrical quantities and is adapted from B.J.Frei's MOLIX code (2021). The module uses several other Sources such as `prec_const`, `model`, `grid`, `array`, `fields`, `basic`, `calculus`, and `miller`.
 
 </div>
 </div>

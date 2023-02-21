@@ -8,4 +8,4 @@ Here, we list the changes that should be done in order to improve GYACOMO
 - [ ] Single precision mode
 ### Programming design improvements
 - [ ] Move time related variables from the `basic` module to the `time_integration` module.
-- [ ] Replace ion/electron specific routines by generic ones in the modules `processing`, `collision` etc.
+- [ ] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision` etc.
