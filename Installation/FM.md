@@ -14,3 +14,8 @@ gfortran SampleFM.f95  -c -O3
 gfortran  fmsave.o  fm.o  fmzm90.o  SampleFM.o -o SampleFM
 ./SampleFM
 ```
+we gather all .mod in one directory
+```
+mkdir mod
+mv *.mod mod
+```
