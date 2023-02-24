@@ -19,7 +19,7 @@ Following the [ETHZ tutorial](https://edu.itp.phys.ethz.ch/hs12/programming_tech
 We get MPI using
 
 * `wget` `https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.5.tar.gz`
-* and extract using `tar -xvf \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*.tar.gz`
+* and extract using `tar -xvf \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*.tar.gz`
 
 We configure the installation to decide its location and make
 
@@ -29,8 +29,8 @@ We configure the installation to decide its location and make
 
 Once the installation is done, we add the path to openmp to the `PATH` variable using the `.bashrc`
 
-* `echo "export PATH=\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$PATH:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$HOME/opt/openmpi/bin" >> $HOME/.bashrc`
-* `echo "export LD_LIBRARY_PATH=\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$LD_LIBRARY_PATH:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$HOME/opt/openmpi/lib" \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ >> $HOME/.bashrc`
+* `echo "export PATH=\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$PATH:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$HOME/opt/openmpi/bin" >> $HOME/.bashrc`
+* `echo "export LD_LIBRARY_PATH=\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$LD_LIBRARY_PATH:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\$HOME/opt/openmpi/lib" \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ >> $HOME/.bashrc`
 
 To test the MPI installation, we compile a `mpi_hello_world.c` using `mpif90 mpi_hello_world.c -o mpi_hello_world`.
 
@@ -91,7 +91,7 @@ The following libraries are installed locally in the `$HOME/lib` folder.
 
 #### hdf5
 
-We download the hdf5 1.14.0 version on the [HDF website](https://www.hdfgroup.org/downloads/hdf5/source-code/) and unzip the archive in `/lib`. Now we follow the instructions given in the `futils` documentation, i.e. the command lines 
+We download the hdf5 1.14.0 version on the [HDF website](https://www.hdfgroup.org/downloads/hdf5/source-code/) and unzip the archive in `/lib`. Now we follow the instructions given in the `futils` documentation, i.e. the command lines
 
 ```
 export F9X=mpif90
@@ -107,6 +107,7 @@ PREFIX=$HOME/lib/hdf5-$VERSION
 
 <details>
 <summary>the installation should give at the end</summary>
+```
 Features:
 ---------
                      Parallel HDF5: yes
@@ -134,6 +135,7 @@ Dimension scales w/ new references: no
                   Use file locking: best-effort
          Strict file format checks: no
       Optimization instrumentation: no
+```
 </details>
 
 #### zlib
