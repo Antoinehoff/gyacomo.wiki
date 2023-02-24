@@ -3,12 +3,15 @@ This is a tutorial to install gyacomo from a completly blank version of Debian (
 #### Basic programming environnement
 
 We install `gcc` and `make` :
+
 ```
 sudo apt-get update
 sudo apt-get install build-essential
 sudo apt-get install manpages-dev
 ```
+
 And `gfortran`
+
 ```
 sudo apt install gfortran
 ```
@@ -18,21 +21,27 @@ sudo apt install gfortran
 Following the [ETHZ tutorial](https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf), we create a temporary directory where to compile MPI.
 
 We get MPI using
+
 ```
 wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.5.tar.gz
 tar -xvf openmpi-4.1.5.tar.gz
 ```
+
 We configure the installation to decide its location and make (5min)
+
 ```
 ./configure --prefix=$HOME/opt/openmpi
 make all
 make install
 ```
+
 Once the installation is done, we add the path to openmp to the `PATH` variable using the `.bashrc`
+
 ```
 echo "export PATH=$PATH:$HOME/opt/openmpi/bin" >> $HOME/.bashrc
 echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/opt/openmpi/lib" >>$HOME/.bashrc
 ```
+
 To test the MPI installation, we compile a `mpi_hello_world.c` using `mpif90 mpi_hello_world.c -o mpi_hello_world`.
 
 <details>
@@ -101,12 +110,9 @@ VERSION=1.12.0
 PREFIX=$HOME/lib/hdf5-$VERSION
 ./configure --prefix=$PREFIX --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 ```
+
 <details>
-<summary>
-
-At the end of the configuration, one should get
-
-</summary>
+<summary>At the end of the configuration, one should get</summary>
 
 ```
 Features:
@@ -139,43 +145,46 @@ Dimension scales w/ new references: no
 ```
 
 </details>
-Then we can make the library
+
+ Then we can make the library
 ```
-make 2>&1 | tee make.log
-make install 2>&1 | tee -a make.log
+make 2>&1 | tee make.log make install 2>&1 | tee -a make.log
+
 ```
 
 #### zlib
 We download the library from [zlib.net](https://www.zlib.net/)
 ```
-wget https://zlib.net/zlib-1.2.13.tar.gz
-tar -xvf zlib-1.2.13.tar.gz
-cd zlib-1.2.13
-./configure
-make
+
+wget https://zlib.net/zlib-1.2.13.tar.gz tar -xvf zlib-1.2.13.tar.gz cd zlib-1.2.13 ./configure make
+
 ```
 
 #### futils (requirements: hdf5, zlib)
 We clone the git repository from [c4science](https://c4science.ch/diffusion/FUTILS/)
 ```
+
 git clone https://c4science.ch/diffusion/FUTILS/futils.git
+
 ```
 We have to modify the `Makefile `in `futils/src` by indicating the path to our hdf5 installation on line 35
 ```
+
 HDF5=$HOME/lib/hdf5-1.14.0
+
 ```
 (or we can add in the .bashrc a variable `HDF5_ROOT`)
 and commenting on line 37
 ```
+
 OPT = -O3 #-fast -Mvect=simd -Munroll -Mlarge_arrays
+
 ```
 (if one uses `mpiifort`, the compiler must be changed too)
 Then we can install :
 ```
-cd futils/src
-make lib
-make install
-```
+cd futils/src make lib make install
 /home/ahoffmann/lib/hdf5-1.14.0
 ```
+
 #### FFTW3-MPI (requirements: mpi)
