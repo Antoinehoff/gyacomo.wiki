@@ -24,6 +24,8 @@ To install the library we create manually the directories
 ```
 mkdir -p include/O
 mkdir -p include/g
+mkdir -p lib/O
+mkdir -p lib/g
 ```
 then we can
 ```
