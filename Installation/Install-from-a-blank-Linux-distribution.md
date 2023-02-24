@@ -31,6 +31,11 @@ FUTILS_DIR = $(HOME)/lib/futils/src
 </details>
 
 #### Compilation of gyacomo
+The compilation flags must be set correctly in order to use the mpif90 compiler
+```
+F90 = mpif90
+all: F90FLAGS = -std=legacy -ffree-line-length-0 -O3
+```
 we can now compile `gyacomo` using
 ```
 make
