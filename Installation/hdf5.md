@@ -1,6 +1,11 @@
 _Requires [zlib](Installation/zlib)_
-~~We download the hdf5 1.14.0 version on the [HDF website](https://www.hdfgroup.org/downloads/hdf5/source-code/)~~
-We download the hdf5 1.8.22 version on the [HDF website](https://portal.hdfgroup.org/display/support/HDF5+1.8.22#files) and unzip the archive in `/lib`. Now we follow the instructions given in the `futils` documentation, i.e. the command lines
+We download the hdf5 ~~1.14.0 version on the [HDF website](https://www.hdfgroup.org/downloads/hdf5/source-code/)~~
+1.8.22 version on the [HDF website](https://portal.hdfgroup.org/display/support/HDF5+1.8.22#files) and unzip the archive in `/lib`. 
+```
+wget https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8/hdf5-1.8.22/src/hdf5-1.8.22.tar.gz
+tar -xvf hdf5-1.8.22.tar.gz
+```
+Now we follow the instructions given in the `futils` documentation, i.e. the command lines
 
 ```
 export F9X=mpif90
