@@ -19,7 +19,7 @@ Following the [ETHZ tutorial](https://edu.itp.phys.ethz.ch/hs12/programming_tech
 We get MPI using
 
 * `wget` `https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.5.tar.gz`
-* and extract using `tar -xvf \\\*.tar.gz`
+* and extract using `tar -xvf \\\\\\\*.tar.gz`
 
 We configure the installation to decide its location and make
 
@@ -29,8 +29,8 @@ We configure the installation to decide its location and make
 
 Once the installation is done, we add the path to openmp to the `PATH` variable using the `.bashrc`
 
-* `echo "export PATH=\\\\$PATH:\\\\$HOME/opt/openmpi/bin" >> $HOME/.bashrc`
-* `echo "export LD_LIBRARY_PATH=\\\\$LD_LIBRARY_PATH:\\\\$HOME/opt/openmpi/lib" \\\\ >> $HOME/.bashrc`
+* `echo "export PATH=\\\\\\\\$PATH:\\\\\\\\$HOME/opt/openmpi/bin" >> $HOME/.bashrc`
+* `echo "export LD_LIBRARY_PATH=\\\\\\\\$LD_LIBRARY_PATH:\\\\\\\\$HOME/opt/openmpi/lib" \\\\\\\\ >> $HOME/.bashrc`
 
 To test the MPI installation, we compile a `mpi_hello_world.c` using `mpif90 mpi_hello_world.c -o mpi_hello_world`.
 
@@ -67,7 +67,7 @@ int main(int argc, char** argv) {
 
 </details>
 
- and then running the executable as mpirun -np 4 mpi_hello_world
+and then running the executable as mpirun -np 4 mpi_hello_world
 
 <details>
 <summary>
@@ -75,6 +75,7 @@ int main(int argc, char** argv) {
 `mpirun -np 4 mpi_hello_world`
 
 </summary>
+
 
 ```
 Hello world from processor Monolith, rank 0 out of 4 processors
@@ -85,3 +86,10 @@ Hello world from processor Monolith, rank 3 out of 4 processors
 
 </details>
 
+#### FFTW3-MPI
+
+#### hdf5
+
+#### zlib
+
+#### futils
