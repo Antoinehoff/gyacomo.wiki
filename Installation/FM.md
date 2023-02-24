@@ -1,8 +1,16 @@
-We download the files from the [FM website](https://dmsmith.lmu.build/) and simply compile them using make
+We download the files from the [FM website](https://dmsmith.lmu.build/) and simply compile them manually (the Makefile is not working).
 ```
 wget https://dmsmith.lmu.build/FM1.4/FM_files.zip
 unzip FM_files.zip
 mv FM_files FM
 cd FM
-make
+gfortran fmsave.f95  -c -O3
+gfortran fm.f95  -c -O3
+gfortran fmzm90.f95  -c -O3
+gfortran TestFM.f95  -c -O3
+gfortran  fmsave.o  fm.o  fmzm90.o  TestFM.o  -o TestFM
+./TestFM
+gfortran SampleFM.f95  -c -O3
+gfortran  fmsave.o  fm.o  fmzm90.o  SampleFM.o -o SampleFM
+./SampleFM
 ```
