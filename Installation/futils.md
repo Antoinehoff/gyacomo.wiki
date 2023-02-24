@@ -19,6 +19,13 @@ Then we can install :
 ```
 cd futils/src 
 make lib 
+```
+To install the library we create manually the directories
+```
+mkdir -p include/O
+mkdir -p include/g
+```
+then we can
+```
 make install
-/home/ahoffmann/lib/hdf5-1.14.0
 ```
