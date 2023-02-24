@@ -23,7 +23,7 @@ Dimension scales w/ new references: no
                   Build HDF5 Tools: yes
                    Build GIF Tools: no
                       Threadsafety: no
-               Default API mapping: v114
+               Default API mapping: v110
     With deprecated public symbols: yes
             I/O filters (external):
                      Map (H5M) API: no
