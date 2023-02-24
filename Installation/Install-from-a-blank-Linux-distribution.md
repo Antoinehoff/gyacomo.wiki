@@ -1,3 +1,5 @@
+_Warning : this installation does not work entirely, the code compile but nonlinear simulations gives linear results (problem with FFTW library that outputs 0). Moreover, the output does not work when using MPI (futils+mpi)_
+
 This is a tutorial to install gyacomo from a completly blank version of Debian (in particular, it is done on a WSL 2 version on Debian, runing on Windows 10). To compile GYACOMO, one needs:
 
 1. A [basic programming environnement](Installation/basic%20programming%20environement) with a `mpif90` compiler (or intel one) and `make`.
@@ -45,3 +47,4 @@ One can clean the .mod file with
 ```
 mv *.mod mod
 ```
+
