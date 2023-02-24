@@ -7,7 +7,7 @@ export CC=mpicc
 ./configure --prefix=/usr/local/hdf5 --with-default-api-version=v110 --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 make
 make check
-make install
+sudo make install
 make check-install
 ```
 
