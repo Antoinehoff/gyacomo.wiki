@@ -3,9 +3,9 @@ We download the hdf5 1.14.0 version on the [HDF website](https://www.hdfgroup.or
 ```
 export F9X=mpif90
 export CC=mpicc
-VERSION=1.12.0
+VERSION=1.14.0
 PREFIX=$HOME/lib/hdf5-$VERSION
-./configure --prefix=$PREFIX --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
+./configure --prefix=$PREFIX --with-default-api-version=v110 --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 ```
 
 <details>
