@@ -3,35 +3,36 @@ This is a tutorial to install gyacomo from a completly blank version of Debian (
 #### Basic programming environnement
 
 We install `gcc` and `make` :
-
-* `sudo apt-get update`
-* `sudo apt-get install build-essential`
-* `sudo apt-get install manpages-dev`
-
+```
+sudo apt-get update
+sudo apt-get install build-essential
+sudo apt-get install manpages-dev
+```
 And `gfortran`
-
-* `sudo apt install gfortran`
+```
+sudo apt install gfortran
+```
 
 #### MPI fortran installation
 
 Following the [ETHZ tutorial](https://edu.itp.phys.ethz.ch/hs12/programming_techniques/openmpi.pdf), we create a temporary directory where to compile MPI.
 
 We get MPI using
-
-* `wget` `https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.5.tar.gz`
-* and extract using `tar -xvf openmpi-4.1.5.tar.gz`
-
-We configure the installation to decide its location and make
-
-* `./configure --prefix=$HOME/opt/openmpi`
-* `make all` (<span dir="">\~</span>5min)
-* `make install`
-
+```
+wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.5.tar.gz
+tar -xvf openmpi-4.1.5.tar.gz
+```
+We configure the installation to decide its location and make (5min)
+```
+./configure --prefix=$HOME/opt/openmpi
+make all
+make install
+```
 Once the installation is done, we add the path to openmp to the `PATH` variable using the `.bashrc`
-
-* `echo "export PATH=`$`PATH:`$`HOME/opt/openmpi/bin" >> $HOME/.bashrc`
-* `echo "export LD_LIBRARY_PATH=`$`LD_LIBRARY_PATH:`$`HOME/opt/openmpi/lib" >> `$`HOME/.bashrc`
-
+```
+echo "export PATH=$PATH:$HOME/opt/openmpi/bin" >> $HOME/.bashrc
+echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/opt/openmpi/lib" >>$HOME/.bashrc
+```
 To test the MPI installation, we compile a `mpi_hello_world.c` using `mpif90 mpi_hello_world.c -o mpi_hello_world`.
 
 <details>
@@ -107,35 +108,7 @@ PREFIX=$HOME/lib/hdf5-$VERSION
 
 <details>
 <summary>the installation should give at the end</summary>
-```
-Features:
----------
-                     Parallel HDF5: yes
-  Parallel Filtered Dataset Writes: yes
-                Large Parallel I/O: yes
-                High-level library: yes
-Dimension scales w/ new references: no
-                  Build HDF5 Tests: yes
-                  Build HDF5 Tools: yes
-                   Build GIF Tools: no
-                      Threadsafety: no
-               Default API mapping: v114
-    With deprecated public symbols: yes
-            I/O filters (external):
-                     Map (H5M) API: no
-                        Direct VFD: no
-                        Mirror VFD: no
-                     Subfiling VFD: no
-                (Read-Only) S3 VFD: no
-              (Read-Only) HDFS VFD: no
-    Packages w/ extra debug output: none
-                       API tracing: no
-              Using memory checker: no
-            Function stack tracing: no
-                  Use file locking: best-effort
-         Strict file format checks: no
-      Optimization instrumentation: no
-```
+ \`\`\` Features: --------- Parallel HDF5: yes Parallel Filtered Dataset Writes: yes Large Parallel I/O: yes High-level library: yes Dimension scales w/ new references: no Build HDF5 Tests: yes Build HDF5 Tools: yes Build GIF Tools: no Threadsafety: no Default API mapping: v114 With deprecated public symbols: yes I/O filters (external): Map (H5M) API: no Direct VFD: no Mirror VFD: no Subfiling VFD: no (Read-Only) S3 VFD: no (Read-Only) HDFS VFD: no Packages w/ extra debug output: none API tracing: no Using memory checker: no Function stack tracing: no Use file locking: best-effort Strict file format checks: no Optimization instrumentation: no \`\`\`
 </details>
 
 #### zlib
