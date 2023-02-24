@@ -1,4 +1,4 @@
-#### Basic programming environement
+#### gfortran and make
 
 We install `gcc` and `make` :
 
