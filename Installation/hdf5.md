@@ -45,7 +45,8 @@ Dimension scales w/ new references: no
 
  Then we can make the library
 ```
-make 2>&1 | tee make.log 
-make install 2>&1 | tee -a make.log
+sudo make 2>&1 | tee make.log 
+sudo make install 2>&1 | tee -a make.log
 
 ```
+with the sudo command to allow writing in the /usr/
