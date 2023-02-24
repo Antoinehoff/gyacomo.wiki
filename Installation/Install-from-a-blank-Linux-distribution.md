@@ -8,7 +8,7 @@ This is a tutorial to install gyacomo from a completly blank version of Debian (
 4. The [HDF5 library](Installation/hdf5)
 5. The [futils library](Installation/futils) (from this point one can already make some objects in `/gyacomo` by typing `make` up to `fourier_mod`)
 6. The [FFTW3-MPI library](Installation/FFTW3%20MPI)
-7. Arbitrary precision library [FM](Installation/FM)
+7. The arbitrary precision library [FM](Installation/FM)
 
 Now we have to make sure that /gyacomo/local/dirs.inc points toward the correct folder for our different libraries. In this example the `dirs.inc` should look like
 <details>
