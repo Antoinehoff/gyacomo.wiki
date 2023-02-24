@@ -1,10 +1,11 @@
 _Requires [zlib](Installation/zlib)_
-We download the hdf5 1.14.0 version on the [HDF website](https://www.hdfgroup.org/downloads/hdf5/source-code/) and unzip the archive in `/lib`. Now we follow the instructions given in the `futils` documentation, i.e. the command lines
+~~We download the hdf5 1.14.0 version on the [HDF website](https://www.hdfgroup.org/downloads/hdf5/source-code/)~~
+We download the hdf5 1.8.22 version on the [HDF website](https://portal.hdfgroup.org/display/support/HDF5+1.8.22#files) and unzip the archive in `/lib`. Now we follow the instructions given in the `futils` documentation, i.e. the command lines
 
 ```
 export F9X=mpif90
 export CC=mpicc
-./configure --prefix=/usr/local/hdf5 --with-default-api-version=v110 --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
+./configure --prefix=/usr/local/hdf5 ~~--with-default-api-version=v110~~ --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 make
 make check
 sudo make install
