@@ -5,7 +5,7 @@ We download the hdf5 1.8.22 version on the [HDF website](https://portal.hdfgroup
 ```
 export F9X=mpif90
 export CC=mpicc
-./configure --prefix=/usr/local/hdf5 ~~--with-default-api-version=v110~~ --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
+./configure --prefix=/usr/local/hdf5 --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 make
 make check
 sudo make install
