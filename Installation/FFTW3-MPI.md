@@ -1,0 +1,1 @@
+After having installed `MPI`, one can install the FFTW3-MPI library with the following procedure.
