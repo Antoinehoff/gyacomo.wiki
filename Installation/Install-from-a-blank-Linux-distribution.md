@@ -29,3 +29,14 @@ FUTILS_DIR = $(HOME)/lib/futils/src
 ```
 
 </details>
+
+#### Compilation
+we can now compile `gyacomo` using
+```
+make
+```
+the resulting binary is located in `/bin/gyacomo`.
+One can clean the .mod file with
+```
+mv *.mod mod
+```
