@@ -11,6 +11,7 @@ This is a tutorial to install gyacomo from a completly blank version of Debian (
 Now we have to make sure that /gyacomo/local/dirs.inc points toward the correct folder for our different libraries. In this example the `dirs.inc` should look like
 <details>
 <summary>Click to expand</summary>
+
 ```
 #Local code, binaries, pputils library
 PREFIX   = $(HOME)/gyacomo
@@ -25,4 +26,5 @@ FMDIR       = $(HOME)/lib/FM
 FFTW3DIR    = $(HOME)/lib/fftw-3.3.10
 FUTILS_DIR = $(HOME)/lib/futils/src
 ```
+
 </details>
