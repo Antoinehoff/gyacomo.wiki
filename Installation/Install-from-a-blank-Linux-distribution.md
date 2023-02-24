@@ -4,5 +4,6 @@ To compile GYACOMO, one needs:
 2. The [message passing interface](Installation/basic programming environement) MPI for fortran
 3. The [zlib library](Installation/zlib)
 4. The [HDF5 library](Installation/hdf5)
-5. The [futils library](Installation/futils) (from this point one can already make some objects in `/gyacomo` by typing `make` up to the `fourier_mod`.
+5. The [futils library](Installation/futils) 
+(from this point one can already make some objects in `/gyacomo` by typing `make` up to `fourier_mod`)
 6. The [FFTW3-MPI library](Installation/FFTW3 MPI)
