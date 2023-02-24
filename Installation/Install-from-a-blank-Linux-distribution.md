@@ -7,3 +7,4 @@ To compile GYACOMO, one needs:
 5. The [futils library](Installation/futils) 
 (from this point one can already make some objects in `/gyacomo` by typing `make` up to `fourier_mod`)
 6. The [FFTW3-MPI library](Installation/FFTW3 MPI)
+7. Arbitrary precision library [FM](Installation/FM)
