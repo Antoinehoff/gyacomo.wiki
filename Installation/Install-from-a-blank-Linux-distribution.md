@@ -30,7 +30,7 @@ FUTILS_DIR = $(HOME)/lib/futils/src
 
 </details>
 
-#### Compilation
+#### Compilation of gyacomo
 we can now compile `gyacomo` using
 ```
 make
