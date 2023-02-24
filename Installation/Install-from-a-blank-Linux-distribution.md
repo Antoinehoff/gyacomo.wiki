@@ -21,7 +21,8 @@ OBJDIR   = $(PREFIX)/obj
 LIBDIR   = $(PREFIX)/lib
 MODDIR   = $(PREFIX)/mod
 
-HDF5FTN_LIB = $(HOME)/lib/hdf5-1.12.0/fortran/lib
+HDF5_LIB   = $(HDF5_ROOT)/lib
+HDF5FTN_LIB = $(HDF5_ROOT)/fortran/lib
 FMDIR       = $(HOME)/lib/FM
 FFTW3DIR    = $(HOME)/lib/fftw-3.3.10
 FUTILS_DIR = $(HOME)/lib/futils/src
