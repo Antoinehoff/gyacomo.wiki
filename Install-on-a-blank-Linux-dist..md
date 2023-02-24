@@ -86,10 +86,10 @@ Hello world from processor Monolith, rank 3 out of 4 processors
 
 </details>
 
-#### FFTW3-MPI
-
 #### hdf5
 
 #### zlib
 
 #### futils
+
+#### FFTW3-MPI
