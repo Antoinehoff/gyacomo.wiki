@@ -99,16 +99,12 @@ export F9X=mpif90
 export CC=mpicc
 VERSION=1.12.0
 PREFIX=$HOME/lib/hdf5-$VERSION
-./configure --prefix=$PREFIX \
- --enable-fortran \
- --enable-parallel \
- --disable-shared \
- 2>&1 | tee configure.log
+./configure --prefix=$PREFIX --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 ```
 <details>
 <summary>
 
-At the end of the installation, one should get
+At the end of the configuration, one should get
 
 </summary>
 
@@ -143,6 +139,11 @@ Dimension scales w/ new references: no
 ```
 
 </details>
+Then we can make the library
+```
+make 2>&1 | tee make.log
+make install 2>&1 | tee -a make.log
+```
 
 #### zlib
 We download the library from [zlib.net](https://www.zlib.net/)
@@ -155,5 +156,26 @@ make
 ```
 
 #### futils (requirements: hdf5, zlib)
-
+We clone the git repository from [c4science](https://c4science.ch/diffusion/FUTILS/)
+```
+git clone https://c4science.ch/diffusion/FUTILS/futils.git
+```
+We have to modify the `Makefile `in `futils/src` by indicating the path to our hdf5 installation on line 35
+```
+HDF5=$HOME/lib/hdf5-1.14.0
+```
+(or we can add in the .bashrc a variable `HDF5_ROOT`)
+and commenting on line 37
+```
+OPT = -O3 #-fast -Mvect=simd -Munroll -Mlarge_arrays
+```
+(if one uses `mpiifort`, the compiler must be changed too)
+Then we can install :
+```
+cd futils/src
+make lib
+make install
+```
+/home/ahoffmann/lib/hdf5-1.14.0
+```
 #### FFTW3-MPI (requirements: mpi)
