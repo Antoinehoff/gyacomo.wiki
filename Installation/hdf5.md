@@ -60,5 +60,5 @@ make install 2>&1 | tee -a make.log
 ```
 To help in the [`futils` installation](Installation/futils) we define the variable `HDF5_ROOT` by adding a line in the `.bashrc` :
 ```
-export HDF5_ROOT=/usr/local/hdf5
+export HDF5_ROOT=/usr/local/hdf5-1.8.22
 ```
