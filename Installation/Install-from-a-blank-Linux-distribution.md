@@ -1,7 +1,9 @@
 _Warning : in this installation the output does not work when using MPI (futils+mpi) currently debugging it.._
 
-This is a tutorial to install gyacomo from a completly blank version of Debian (in particular, it is done on a WSL 2 version on Debian, runing on Windows 10). To compile GYACOMO, one needs:
+This is a tutorial to install gyacomo from a completly blank version of Debian (in particular, it is done on a WSL 2 version on Debian, runing on Windows 10). 
 
+#### Required environement
+To compile GYACOMO, one needs:
 1. A [basic programming environnement](Installation/basic%20programming%20environement) with a `mpif90` compiler (or intel one) and `make`.
 2. The [message passing interface](Installation/basic%20programming%20environement) MPI for fortran
 3. The [zlib library](Installation/zlib)
