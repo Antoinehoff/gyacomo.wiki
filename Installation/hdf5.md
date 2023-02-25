@@ -10,7 +10,7 @@ Now we follow the instructions given in the `futils` documentation, i.e. the com
 ```
 export F9X=mpif90
 export CC=mpicc
-./configure --prefix=/usr/local/hdf5 --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
+./configure --prefix=/usr/local/hdf5-1.8.22 --enable-fortran --enable-parallel --disable-shared 2>&1 | tee configure.log
 make
 make check
 sudo make install
