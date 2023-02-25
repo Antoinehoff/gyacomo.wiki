@@ -4,13 +4,12 @@ This is a tutorial to install gyacomo from a completly blank version of Debian (
 
 #### Required environement
 To compile GYACOMO, one needs:
-1. A [basic programming environnement](Installation/basic%20programming%20environement) with a `mpif90` compiler (or intel one) and `make`.
-2. The [message passing interface](Installation/basic%20programming%20environement) MPI for fortran
-3. The [zlib library](Installation/zlib)
-4. The [HDF5 library](Installation/hdf5)
-5. The [futils library](Installation/futils) (from this point one can already make some objects in `/gyacomo` by typing `make` up to `fourier_mod`)
-6. The [FFTW3-MPI library](Installation/FFTW3%20MPI)
-7. The arbitrary precision library [FM](Installation/FM)
+1. A basic programming environnement with a [1. MPI fortran compiler](Installation/Fortran MPI).
+2. The [zlib library](Installation/2. zlib)
+3. The [HDF5 library](Installation/3. hdf5)
+4. The [futils library](Installation/4. futils) (from this point one can already make some objects in `/gyacomo` by typing `make` up to `fourier_mod`)
+5. The arbitrary precision library [FM](Installation/5. FM)
+6. The [FFTW3-MPI library](Installation/6. FFTW3 MPI)
 
 Now we have to make sure that /gyacomo/local/dirs.inc points toward the correct folder for our different libraries. In this example the `dirs.inc` should look like
 <details>
