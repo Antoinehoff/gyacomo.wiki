@@ -31,3 +31,4 @@ then we can
 ```
 make install
 ```
+You may want to continue the installation procedure to the [FN page](4. FM).
