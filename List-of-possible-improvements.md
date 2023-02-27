@@ -15,3 +15,4 @@ Here, we list the changes that should be done in order to improve GYACOMO
 
 * [ ] Move time related variables from the `basic` module to the `time_integration` module.
 * [ ] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision`, `ghosts`
+* [ ] Rehandle the checkfield. Make a function that does not create a copy. (5D checkfield, 3D checkfield)
