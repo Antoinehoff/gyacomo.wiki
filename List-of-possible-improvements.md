@@ -4,6 +4,7 @@ Here, we list the changes that should be done in order to improve GYACOMO
 
 * [ ] Add and benchmark pressure effects (e.g. alpha not 0 in s-alpha)
 * [ ] Add rhostar effects
+* [ ] Take into account staggered grid in the computation of the transport when electro magnetic effects are included (see e.g. `processing_mod.F90` compute_radial_transport)
 
 ### Performance improvements
 
