@@ -40,7 +40,9 @@
 * moment_rhs routine is also slightly slower. I tested to swap loops to avoid loading too much p_int variables but it did not change the comp. time. Removing the IF that check for closure does not affect either.
 * Closure is also slower (2s against 0.7s).
 
-### 2nd test: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 50, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p)
+### 2nd test: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 10, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p)
+
+_Gyacomo 1 perf: 1min 51s on SPCPC606_![Screenshot_20230322_115328](uploads/9f198d4321cc2f553e1811e1184fcabc/Screenshot_20230322_115328.png)
 
 * I tried a new version to exchange the p ghosts by creating a 1D slice and exchanging it for each other indices. This version is much more costly than previously (20% cpu time instead of 1.3%).
 * 
