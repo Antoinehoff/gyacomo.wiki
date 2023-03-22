@@ -42,7 +42,9 @@
 
 ### 2nd test: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 10, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p)
 
-![]()![Screenshot_20230322_120036](uploads/3efa4733e3107e792598f7b1c6e53ad2/Screenshot_20230322_120036.png "Gyacomo 2 (left) vs Gyacomo 1 (right)")
+_Gyacomo 2 (left) vs Gyacomo 1 (right)_
+
+![Screenshot_20230322_120036](uploads/3efa4733e3107e792598f7b1c6e53ad2/Screenshot_20230322_120036.png)
 
 * I tried a new version to exchange the p ghosts by creating a 1D slice and exchanging it for each other indices. This version is much more costly than previously (20% cpu time instead of 1.3%).
 * 
