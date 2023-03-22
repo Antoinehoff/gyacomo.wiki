@@ -23,9 +23,9 @@
 * With the new indexation, the subroutines that take array as arguments do not create copies anymore. When needed, a copy is created manually so that it is explicit and visible (e.g., the computation of `z`-gradients in `processing` module).
 * All dimensions now have a `local_n_offset` variable that accounts for the offset of the start index with respect to the real indexation. The equivalency between old and new indexation writes, e.g., for the `z` dimension, `izs = 1+local_nz_offset+ngz/2` and `ize = local_nz + local_nz_offset + ngz/2`
 
-## 1st Performance Test
+## Performance Test
 
-#### Parameters: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 50, Nproc_p = 1, Nproc_ky = 6, Nproc_z = 1, beta=0 (only even p)
+### 1st test: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 50, Nproc_p = 1, Nproc_ky = 6, Nproc_z = 1, beta=0 (only even p)
 
 * Process is faster (14s against 21s)
 * Checkfield is slower by far (takes 20% of cpu time vs 5% before)
@@ -40,11 +40,9 @@
 * moment_rhs routine is also slightly slower. I tested to swap loops to avoid loading too much p_int variables but it did not change the comp. time. Removing the IF that check for closure does not affect either.
 * Closure is also slower (2s against 0.7s).
 
-#### Parameters: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 50, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p)
+### 2nd test: 5x3x128x48 2D Z-pinch, dt = 0.01, Tmax = 50, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p)
 
 * I tried a new version to exchange the p ghosts by creating a 1D slice and exchanging it for each other indices. This version is much more costly than previously (20% cpu time instead of 1.3%).
 * 
 
-## 2nd Performance Test
-
-Parameters: 5x3x128x48x16 CBC s-alpha, dt = 0.01, Tmax = 25, Nproc_p = 1, Nproc_ky = 3, Nproc_z = 2.
+### 3rd test: 5x3x128x48x16 CBC s-alpha, dt = 0.01, Tmax = 25, Nproc_p = 1, Nproc_ky = 3, Nproc_z = 2, adiab e
