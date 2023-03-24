@@ -25,34 +25,13 @@
 
 ## Performance Test
 
-### 1st test: 2D Z-pinch (5x3x128x48), dt = 0.01, Tmax = 50, Nproc_p = 1, Nproc_ky = 6, Nproc_z = 1, beta=0 (only even p), DGGK
+I present here a performance test using the cyclone base case parameters. This test is done on my local desktop machine with a 6 cores intel i7 coffee lake CPU.
 
-* Process is faster (14s against 21s)
-* Checkfield is slower by far (takes 20% of cpu time vs 5% before)
-  * It is not obvious where the discrepency resides. Maybe it is due to the increase of dimensionality of the moments array (7D to 8D)
-  * It is overpass by redisigning the checkfield subroutine. It now test nan and inf on the field phi that is much smaller. Moreover, we apply anti-aliasing for the current updatetlevel only. Same for symmetry.
-  * After this optimization, checkfiled cost 2.4% of cpu time.
-* Advance_moments is faster due to the fact that we do not use the advance_fields routine anymore but we wrote explicitely the loops over all array elements. (2x speedup)
-* The nonlinear term evaluation time is very similar in both versions
-* The evaluation of the Dougherty collision operator is slightly slower for not obvious reasons.
-* The Poisson solver is faster but its cost is insignificant anyway.
-* The collision with COSOLVER matrices is comparable to before but it was done by combining the Caa matrices with CabT to apply it only once on the nadiab_moment array in apply_COSOlver_mat routine. There is still a small speed down of the evaluation of the cosolver collision term.
-* moment_rhs routine is also slightly slower. I tested to swap loops to avoid loading too much p_int variables but it did not change the comp. time. Removing the IF that check for closure does not affect either.
-* Closure is also slower (2s against 0.7s).
-
-### 2nd test: 2D Z-pinch (5x3x128x48), dt = 0.01, Tmax = 10, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p), SGGK
-
-_Gyacomo 23 (left) vs Gyacomo 22 (right)_
-
-![Screenshot_20230322_120036](uploads/3efa4733e3107e792598f7b1c6e53ad2/Screenshot_20230322_120036.png)
-
-* I tried a new version to exchange the p ghosts by creating a 1D slice and exchanging it for each other indices. This version is much more costly than previously (20% cpu time instead of 1.3%).
-
-### 3rd test: CBC s-alpha (5x3x128x48x16), dt = 0.01
+### CBC s-alpha (5x3x128x48x16), dt = 0.01
 
 * The new version is faster by far when considering the cyclone base case (we can do twice as much steps in the same time see figure under)
 
-  ![prof_cbc_gyac23vs22](uploads/8456cd5b2dd2f7a551fb573d6a0fb7fb/prof_cbc_gyac23vs22.png)
-* The parallelization is not optimal with more than one proc. in the Hermite distribution (see figure under)
+  ![prof_cbc_gyac23vs22](uploads/bcc71596858a427c85f6974c446ef8e8/prof_cbc_gyac23vs22.png)
+* The parallelization is not optimal with more than one proc. in the Hermite distribution (see figure under). The ghosts communication explodes because of the exchanges of p ghosts. It is expected to be efficient only when Np_local>>Ngp=4. Here Np_local = 2
 
   ![prof_cbc_gyac2](uploads/00d9b30bcbff6a1ba0250d415f9fb1e9/prof_cbc_gyac2.png)
