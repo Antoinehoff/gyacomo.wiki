@@ -32,6 +32,8 @@ I present here a performance test using the cyclone base case parameters. This t
 * The new version is faster by far when considering the cyclone base case (we can do twice as much steps in the same time see figure under)
 
   ![prof_cbc_gyac23vs22](uploads/bcc71596858a427c85f6974c446ef8e8/prof_cbc_gyac23vs22.png)
+* The major gain resides in the advance_field method that is now an explicit loop instead of a loop over p,j and a call to a function looping over kx,ky,z.
+* The checkfield routine is also much faster because it checks the sum of phi and not the sum of all moments.
 * The parallelization is not optimal with more than one proc. in the Hermite distribution (see figure under). The ghosts communication explodes because of the exchanges of p ghosts. It is expected to be efficient only when Np_local>>Ngp=4. Here Np_local = 2
 
   ![prof_cbc_gyac2](uploads/00d9b30bcbff6a1ba0250d415f9fb1e9/prof_cbc_gyac2.png)
