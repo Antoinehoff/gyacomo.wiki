@@ -42,16 +42,17 @@
 
 ### 2nd test: 2D Z-pinch (5x3x128x48), dt = 0.01, Tmax = 10, Nproc_p = 2, Nproc_ky = 3, Nproc_z = 1, beta=0.01 (all p), SGGK
 
-_Gyacomo 2 (left) vs Gyacomo 1 (right)_
+_Gyacomo 23 (left) vs Gyacomo 22 (right)_
 
 ![Screenshot_20230322_120036](uploads/3efa4733e3107e792598f7b1c6e53ad2/Screenshot_20230322_120036.png)
 
 * I tried a new version to exchange the p ghosts by creating a 1D slice and exchanging it for each other indices. This version is much more costly than previously (20% cpu time instead of 1.3%).
 
-### 3rd test: CBC s-alpha (5x3x128x48x16), dt = 0.01, Tmax = 25, Nproc_p = 1, Nproc_ky = 6, Nproc_z =1, adiab e, DGDK
+### 3rd test: CBC s-alpha (5x3x128x48x16), dt = 0.01
 
-* The new version is faster by far when considering the cyclone base case (10min 46s against 22min 56s !)
+* The new version is faster by far when considering the cyclone base case (we can do twice as much steps in the same time see figure under)
 
-### 4th test: CBC s-alpha (5x3x128x48x16), dt = 0.01, Tmax = 25, Nproc_p = 1, Nproc_ky = 3, Nproc_z = 2, adiab e
+  ![prof_cbc_gyac23vs22](uploads/8456cd5b2dd2f7a551fb573d6a0fb7fb/prof_cbc_gyac23vs22.png)
+* The parallelization is not optimal with more than one proc. in the Hermite distribution (see figure under)
 
-* This parallelization (1,3,2) leads to slightly faster results than the one of (1,6,1) used in the 3rd test. (21min 37s against 22min 56s)
+  ![prof_cbc_gyac2](uploads/00d9b30bcbff6a1ba0250d415f9fb1e9/prof_cbc_gyac2.png)
