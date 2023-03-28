@@ -6,7 +6,7 @@ The source code is located in the `src` directory. The `local` directory contain
 
 #### Table of content
 
-- [A tutorial](Tutorial/0. Install from a blank Linux distribution) to install the required library and compile the code
+- [An installation tutorial](Tutorial/0. Install from a blank Linux distribution) of the required library and of the code compilation
 - A list of [Input parameters.](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
 - A page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
 - A [list of the sources](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-sources) used in GYACOMO is also available and documentation pages per module is written progressively.
