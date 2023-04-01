@@ -22,6 +22,7 @@
 * To access the "interior" points of these dimensions, one must shift the indices by `Ng/2` where `Ng` is the number of ghosts. In many places in the code, loops are done between 1 and `local_n` and interior indices (e.g., `izi`) are defined to loop over the interior points of the ghosted dimensions.
 * With the new indexation, the subroutines that take array as arguments do not create copies anymore. When needed, a copy is created manually so that it is explicit and visible (e.g., the computation of `z`-gradients in `processing` module).
 * All dimensions now have a `local_n_offset` variable that accounts for the offset of the start index with respect to the real indexation. The equivalency between old and new indexation writes, e.g., for the `z` dimension, `izs = 1+local_nz_offset+ngz/2` and `ize = local_nz + local_nz_offset + ngz/2`
+* The code can now run in single or double precision. The variable `dp` has been replaced by `xp`, representing a generic precision. `xp` is then set according to compilation options, either to `REAL32` or `REAL64` value in the `prec_const` module. The precision used in MPI is also changed in accordance. To compile in single precision, one has to define the `SINGLE_PRECISION` when the compiler is called, e.g. `mpiifort -DSINGLE_PRECISION ...`.
 
 ## Performance Test
 
