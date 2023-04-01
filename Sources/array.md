@@ -13,3 +13,5 @@ The module `array` contains the declaration of auxiliary arrays used in the prog
 - The inverse of Poisson and Ampere operators to avoid recomputation `inv-op` (see [numerics module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/numerics))
 - Compressed Hermite-Laguerre spectrum `N-pj` (see [processing module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/processing))
 - fluid moments, density `dens-`, bulk parallel and perpendicular velocity `u-` and temperatures `T-`. (see [processing module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/processing))
+
+The [memory module](Sources/memory) allocate the memory of these arrays. One can find there a table gathering the dimensions of each arrays of the code.
