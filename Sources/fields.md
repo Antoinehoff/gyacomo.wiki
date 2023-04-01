@@ -3,4 +3,5 @@ This module defines several arrays that are expressed in the mathematical formul
 - `phi`: This is an array of complex numbers that represents the electrostatic potential. The dimensions of this array are kx, ky, and z.
 - `psi`: This is an array of complex numbers that represents the electromagnetic potential. The dimensions of this array are kx, ky, and z.
 
-The module use the [prec_const module](Sources/prec_const) for the `dp` variables that encodes the precision of the arrays (double or single).
+The module use the [prec_const module](Sources/prec_const) for the `xp` variables that encodes the precision of the arrays (double or single).
+The memory is allocated in the [memory module](Sources/memory).
