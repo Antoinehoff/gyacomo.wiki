@@ -16,8 +16,8 @@ The new [DLRA module](Sources/DLRA) contains the routines necessary to perform a
 
 This routine is done at each RK step (called in the `stepon` subroutine).
 
-### First results
-For this study we use a minimal resolution for a Z-pinch 2D geometry testcase. In particular we use a resolution of $`(N_p\timesN_j\timesN_{ky}\timesN_{kx}\timesN_z)=5\times3\times64\times25\times1`$.
+### First experiments: 2D Z-pinch minimal nonlinear case
+For this study we use a minimal resolution for a Z-pinch 2D geometry testcase. In particular we use a resolution of $`(N_p\times N_j\times N_{ky}\times N_{kx}\times N_z)=3\times 3\times 64\times 25\times 1`$.
 <details><summary>Input file</summary>
 &BASIC
   nrun       = 99999999
@@ -127,3 +127,7 @@ For this study we use a minimal resolution for a Z-pinch 2D geometry testcase. I
   nsv_filter = ???
 /
 </details>
+
+##### Base case (no filtering) 
+Without filtering, GYACOMO23 provides the following results
+![SV_vs_mom_spectrum](uploads/db0dd3a9bc529bd9537f4c063cb2aa7b/SV_vs_mom_spectrum.png)
