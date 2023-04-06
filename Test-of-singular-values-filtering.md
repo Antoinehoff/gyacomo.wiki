@@ -130,4 +130,15 @@ For this study we use a minimal resolution for a Z-pinch 2D geometry testcase. I
 
 ##### Base case (no filtering) 
 Without filtering, GYACOMO23 provides the following results
+![base_Case_HF_ZF](uploads/752eafa66cb948eb3c30465ba23f1579/base_Case_HF_ZF.png)
 ![SV_vs_mom_spectrum](uploads/db0dd3a9bc529bd9537f4c063cb2aa7b/SV_vs_mom_spectrum.png)
+
+#### Filtering the two lowest SV ($`n_{filter}=2`$)
+
+![filter_2_HF_ZF](uploads/af32a68a49a07c09cfbfe9af70e7ba4d/filter_2_HF_ZF.png)
+![filter_2_spectrum](uploads/7656eacb3dfca620d8563cccf6f50519/filter_2_spectrum.png)
+
+#### Filtering the six lowest SV ($`n_{filter}=6`$)
+
+![filter_6_HF_ZF](uploads/c746683537aafa45ec91e5be2572e21c/filter_6_HF_ZF.png)
+![filter_6_spectrum](uploads/6fcfcf9a73fb333e156354399df10412/filter_6_spectrum.png)
