@@ -8,16 +8,16 @@ In this experiment, we test the robustness of the results obtained with GYACOMO2
 
 The new [DLRA module](Sources/DLRA) contains the routines necessary to perform an SVD and its inverse. In particular, its main purpose is to filter the moments SVD for each `z`, `x`, and `a` points following the  procedure :
 
-1. Build a local slice `$A$` from the full moment array at points `z`, `x`, and `a`. The slice is made 2D by compressing the Hermite and Laguerre dimensions, i.e. dim'$(A)=N_{ky}\times(N_p*N_j)$`.
-2. Perform the SVD of `$A$` using LAPACK `ZGESVD`, i.e. `$A=USV^T$`.
-3. Filter the nth lowest singular values in `$S$` and store it in `$S_r=(S_i \forall i<n, 0 \textrm otherwise)$` (the number of filtered value is set by the user through the parameter `nsv_filter`).
-4. Build the filtered version of our original 2D slice, `$A_r=US_rV^T$`.
-5. Put `$A_r$` in the moments array at the current step, resulting in a SVD filtered version of the initial moments data.
+1. Build a local slice $`A`$ from the full moment array at points `z`, `x`, and `a`. The slice is made 2D by compressing the Hermite and Laguerre dimensions, i.e. dim'$(A)=N_{ky}\times(N_p*N_j)$`.
+2. Perform the SVD of $`A`$ using LAPACK `ZGESVD`, i.e. $`A=USV^T`$.
+3. Filter the nth lowest singular values in `$S$` and store it in $`S_r=(S_i \forall i<n, 0 \textrm otherwise)`$ (the number of filtered value is set by the user through the parameter `nsv_filter`).
+4. Build the filtered version of our original 2D slice, $`A_r=US_rV^T`$.
+5. Put $`A_r`$ in the moments array at the current step, resulting in a SVD filtered version of the initial moments data.
 
 This routine is done at each RK step (called in the `stepon` subroutine).
 
 ### First results
-For this study we use a minimal resolution for a Z-pinch 2D geometry testcase. In particular we use a resolution of `$(N_p\timesN_j\timesN_{ky}\timesN_{kx}\timesN_z)=5\times3\times64\times25\times1$`.
+For this study we use a minimal resolution for a Z-pinch 2D geometry testcase. In particular we use a resolution of $`(N_p\timesN_j\timesN_{ky}\timesN_{kx}\timesN_z)=5\times3\times64\times25\times1`$.
 <details><summary>Input file</summary>
 &BASIC
   nrun       = 99999999
