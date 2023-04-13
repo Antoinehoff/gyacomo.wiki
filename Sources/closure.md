@@ -1,10 +1,29 @@
-The module `closure` aims to store moment hierarchy closure models. It does not contains variables and has a single public routine that is called in order to apply the closure on the ghost cells of the `moments_a` array for $`p>P`$ and $`j>J`$.
+This module contains routines to define closures for moment hierarchies in a numerical simulation. Closures are mathematical approximations used to model the behavior of higher-order moments based on lower-order moments in a system. The module provides functionality to set the closure model parameters, read input parameters, apply the closure model to update moments, and output input parameters to a file.
 
-The choice of closure model is stored in the variables `CLOS` in the `model` module. The implemented closure models are 
-- `CLOS`=0 for zero truncation of all moments s.t. `$p>P$` or `$j>J$`.
-- `CLOS`=1 for a maximal degree truncation where all moments of degree $`p+2j>d`$ are truncated, where $`d=\min(P,2*J+1)`$ is the maximal degree where all moments are represented given a set $`(P,J)`$. e.g. $`d = 3`$ means that only the moments s.t. $`p+2j \leq 3`$ are evolved, i.e. $`(p,j) = (0,0),(1,0),(0,1),(2,0),(1,1),(3,0)`$.
-_We do not report significant improvement of the results obtained with this closure than the simple zero truncation one._
+#### Public Variables:
 
-The routine `ghosts_lower_truncation` set to 0 all negative degree moments which is analytically correct. (We use ghosts there to avoid `if` statements in the RHS computation.)
+- `hierarchy_closure`: CHARACTER(len=32) variable that specifies the type of closure for the moment hierarchy. Default value is 'truncation'.
+- `dmax`: INTEGER variable that specifies the maximum degree of evolved moments. Default value is -1, which means it will be automatically set based on other parameters.
+- `nonlinear_closure`: CHARACTER(len=32) variable that specifies the type of nonlinear truncation method for the closure model. Default value is 'truncation'.
+- `nmax`: INTEGER variable that specifies the upper bound of the nonlinear sum over n. Default value is 0.
 
-The routine `ghosts_upper_truncation` set to 0 all moments s.t. `$p>P$` or `$j>J$`.
+#### Public Arrays:
+
+- `evolve_mom`: LOGICAL, DIMENSION(:,:), ALLOCATABLE array that sets if a moment has to be evolved or not. The size of the array depends on the local_np and local_nj variables.
+- `nmaxarray`: INTEGER, DIMENSION(:), ALLOCATABLE array that specifies the upper bound of the nonlinear sum over n. The size of the array depends on the local_nj variable.
+
+#### Public Subroutines:
+
+* `closure_readinputs`: Reads input parameters for the closure model from the lu_in file. 
+* `set_closure_model`: Sets the closure model parameters based on input values and other parameters. 
+* `apply_closure_model`: Applies the closure model to update moments based on the evolved moments array. 
+* `closure_outputinputs`: Writes the input parameters for the closure model to the results_xx.h5 file.
+
+#### Usage:
+
+* Call `closure_readinputs` subroutine to read input parameters for the closure model. 
+* Call `set_closure_model` subroutine to set the closure model parameters based on input values and other parameters. 
+* Call `apply_closure_model` subroutine to apply the closure model and update the moments. 
+* Call `closure_outputinputs` subroutine to write the input parameters for the closure model to a file.
+
+Note: It is important to allocate memory for the `evolve_mom` and `nmaxarray` arrays before using the closure model. The size of these arrays depends on the `local_np` and `local_nj` variables, which need to be set appropriately before calling the closure model subroutines.
