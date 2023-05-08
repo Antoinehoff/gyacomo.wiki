@@ -10,10 +10,11 @@ Here, we list the changes that should be done in order to improve GYACOMO
 
 * [ ] Allow for the evolution of only one ky mode in linear simulations
 * [ ] Test different ways of antialiasing (e.g. GENE and phase shift) to solve the number of Fourier modes provided (and not 2/3)
-* [ ] Single precision mode
-* [ ] Track any temporary array creation and resolve them (e.g.`In call to DOUGHERTYGK_AA, an array temporary was created for argument #14`)
+* [x] Single precision mode
+* [x] Track any temporary array creation and resolve them (e.g.`In call to DOUGHERTYGK_AA, an array temporary was created for argument #14`)
 
 ### Programming design improvements
 
 * [ ] Move time related variables from the `basic` module to the `time_integration` module.
-* [ ] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision`, `ghosts`
+* [x] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision`, `ghosts`
+* [ ] General use of LAPACK, especially for collision matrix but also for linear par of the RHS. (this may require to combine p and j dimensions)
