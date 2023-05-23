@@ -11,7 +11,7 @@ The source code is located in the `src` directory. The `local` directory contain
 - A page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
 - A [list of the sources](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Gyacomo's-sources) used in GYACOMO is also available and documentation pages per module is written progressively.
 - A [page about parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
-- A list of [possible improvements] (https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/List-of-possible-improvements)
+- A list of [possible improvements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/List-of-possible-improvements).
 
 #### Writing convention
 
