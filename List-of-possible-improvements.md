@@ -10,6 +10,7 @@ Here, we list the changes that should be done in order to improve GYACOMO
 
 * [ ] Allow for the evolution of only one ky mode in linear simulations
 * [ ] Test different ways of antialiasing (e.g. GENE and phase shift) to solve the number of Fourier modes provided (and not 2/3)
+* [ ] Improve the computation of the collision with cosolver matrix (very costly at high number of moments)
 * [x] Single precision mode
 * [x] Track any temporary array creation and resolve them (e.g.`In call to DOUGHERTYGK_AA, an array temporary was created for argument #14`)
 
