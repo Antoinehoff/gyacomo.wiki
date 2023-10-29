@@ -1,4 +1,4 @@
-The `diagnose` routine gathers all outputs from the code to the output file.
+The `diagnostics` module gathers all outputs from the code to the output file.
 The output file is in HDF5 format and the routine uses the [FUTILS library] (https://c4science.ch/diffusion/FUTILS/) (see [INSTALLATION.txt](INSTALLATION.txt) to install it) and creates, opens and writes the output file `outputs_XX.h5` with XX the `jobnum` value from 00 to 99 (see [basic](Sources/basic)).
 
 The diagnostics are arranged according to their dimension (0D for time series, 3D for xyz or pjz outputs and 5D for the whole set of gyromoments).
