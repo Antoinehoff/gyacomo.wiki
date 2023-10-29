@@ -1,7 +1,5 @@
 Here is the list of the different input parameters that can be given to GYACOMO. Most of them have default values.
 
-We class them by module. For each species dependent parameter, we write them with the 'a' termination where a=e,i to shorten the lists.
-
 #### Basic
 
 The `BASIC` namelist sets conditions to stop the simulation. It is read in the [basic module](Sources/basic).
@@ -15,8 +13,8 @@ The `BASIC` namelist sets conditions to stop the simulation. It is read in the [
 
 the `GRID` namelist sets the resolution in all spatial and velocity dimensions. It is read in the [grid module](Sources/grid).
 
-* `pmaxa` (integer)- the maximal degree of the Hermite representation for species a. Note that the number of Hermite modes is given by `pmaxa`+1.
-* `jmaxa` (integer)- the maximal degree of the Laguerre representation for species a. Note that the number of Laguerre modes is given by `jmaxa`+1.
+* `pmax` (integer)- the maximal degree of the Hermite basis. Note that the number of Hermite modes is given by `pmax`+1.
+* `jmax` (integer)- the maximal degree of the Laguerre basis. Note that the number of Laguerre modes is given by `jmax`+1.
 * `Nx` (integer)- the resolution in x. It is equal to the number of modes in x, i.e. `Nx = Nkx.`
 * `Lx` (float)- the box size in x, the radial direction. When magnetic shear is nonzero, this value is overwritten to satisfy the sheared z-boundary conditions. However, it can be forced by setting `Nexc=-1` (see `Nexc` parameter).
 * `Ny` (integer)- the resolution in y, the binormal direction. Since we evolve only the positive ky modes, `Nky = Ny/2 + 1`.
@@ -36,13 +34,17 @@ The `GEOMETRY` namelist includes all the magnetic equilibrium settings. It is re
 * `shear` (float)- the magnetic shear for s-alpha or Miller geometry.
 * `eps` (float)- the inverse aspect ratio for s-alpha or Miller geometry.
 * `kappa` (float)- the elongation for Miller geometry.
+* `s_kappa` (float)- elongation shear for Miller geometry.
 * `delta` (float)- the triangularity for Miller geometry.
+* `s_delta` (float)- the triangularity shear for Miller geometry.
 * `zeta` (float)- the squareness for Miller geometry.
+* `s_zeta` (float)- the squareness shear for Miller geometry.
 * `parallel_bc` (string)- the type of parallel boundary condition that is applied for the modes that are unconnected at the z-boundary because of the shear. 'dirichlet' sets these modes to 0 (as per default in GENE). 'periodic' connects them to modes found by applying periodic boundary condition in the kx grid. 'disconnected' sets all z-BC to 0.
+* `Npol`(real)- number of poloidal turns. Real variable to change the length continuously in 3D Z-pinch geometry.
 
-#### OUTPUT_PAR
+#### Diagnostics
 
-The `OUTPUT_PAR` namelist contains all the parameters that set the output (fields and frequency). It is read in the [diagnostic_par module](Sources/diagnostic_par).
+The `DIAGNOSTICS` namelist contains all the parameters that set the output (fields and frequency). It is read in the [diagnostic_par module](Sources/diagnostic_par).
 
 * `nsave_0d` (integer)- period of output in number of steps of the 0D fields. 0D fields are the time traces (heat flux, particle flux)
 * `nsave_1d` (integer)- period of output in number of steps of the 1D fields. There is currently no 1D output.
@@ -60,18 +62,12 @@ The `OUTPUT_PAR` namelist contains all the parameters that set the output (field
 * `write_temp` (logical)- to compute and output the particle temperature.
 * `job2load` (integer)- the ID of the previous results to load. If `job2load=-1`, the simulation will start from the planned initialization. Otherwise, the program will look for an output called `outputs_XX.h5` with `XX` the double digit version of the parameter job2load (e.g. j`ob2load=1`, `XX=01`) and load the last moments snapshot as an initial condition.
 
-#### MODEL_PAR
+#### Model
 
-The `MODEL_PAR` namelist assembles the parameters related to the physical model in use. It is read in the [model module](Sources/model).
+The `MODEL` namelist assembles the parameters related to the physical model in use. It is read in the [model module](Sources/model).
 
-* `CLOS` (integer)- sets the closure model to apply. \
-  `CLOS=0` corresponds to zero truncation for all moments with either p or j larger than `pmax` or `jmax`, respectively. \
-  `CLOS=1` applies a slightly different closure that truncates moments with a velocity degree (d=p+2j) that is higher than the maximal degree where all moments are presents, e.g. for a set (P,J)=(2,1), the maximal degree is D=2 because not all D=3 moments are present in the (2,1) set, e.g. (3,0). This closure is born from a symmetry argument but does not seem to improve results.
-* `NL_CLOS` (integer)- sets the upper bound Nmax on the sum over n in the nonlinear term of the moment hierarchy. \
-  `NL_CLOS>=0` sets Nmax = min(NL_CLOS,J-j) for the term Sapj.\
-  `NL_CLOS=-1` sets Nmax = J-j all the time.\
-  It is recommended to start all nonlinear simulations with `NL_CLOS = 0` and increase it once a steady state is reached. Higher `NL_CLOS` imply higher frequency dynamics which can be hard to resolve and can create numerical instabilities.
 * `LINEARITY` (string)- set if the model is linear or nonlinear. 'linear' to solve the linear initial value problem. 'nonlinear' to run a nonlinear simulation.
+* `Na`(integer)- number of species to evolve (must correspond to the number of `SPECIES` namelist)
 * `KIN_E` (logical)- set the electron model. 'true' for kinetic electrons. 'false' for adiabatic electrons.
 * `mu_x` (float)- numerical diffusion coefficient in the x dimension. This coefficient is normalized by (1/kxmax)^N_HD (see `diff_kx_coeff` variable in the `GRID` module).
 * `mu_y` (float)- numerical diffusion coefficient in the y dimension. This coefficient is normalized by (1/kymax)^N_HD (see `diff_ky_coeff` variable in the `GRID` module).
@@ -80,18 +76,34 @@ The `MODEL_PAR` namelist assembles the parameters related to the physical model 
 * `mu_p` (float)- numerical diffusion coefficient in the Hermite modes. This diffusion is a simple -p^4 Napj with a normalization (1/pmax)^4. We do not use it generally since collision already helps. Another method is do derive d^4/dv^4 f in Hermite moments which gives a more sophisticated version for the Hermite diffusion. It is implemented in `moment_eq_rhs.F90` but commented since not used.
 * `mu_j` (float)- numerical diffusion coefficient in the Laguerre modes. This diffusion is a simple -j^4 Napj with a normalization (1/jmax)^4. We do not use it generally since collision already helps dissipating the energy in velocity space.
 * `nu` (float)- collision frequency parameter. The normalization is different from GS2 and GENE. Here nu=1 is nu=0.49 in the cited GK codes.
-* `tau_a` (float)- normalized temperature tau_a= T_a/T_ref.
-* `sigma_a` (float)- normalized mass ratio sigma_a = m_a/m_ref.
-* `q_a` (float)- charge number.
-* `K_Na` (float)- background density gradient level K_Na = L_ref/L_Na. (omn in GENE)
-* `K_Ta` (float)- background temperature gradient level K_Ta = L_ref/L_Ta. (omt in GENE)
 * `GradB` (float)- magnetic field gradient strength GradB = L_ref/L_gradB.
 * `CurvB` (float)- magnetic field curvature CurvB = L_ref/L_curvB.
 * `lambdaD` (float)- Debye length. (not tested)
 
-#### COLLISION_PAR
+#### Closure
+* `hierarchy_closure` (string)- sets the closure model to apply. \
+  `truncation` corresponds to zero truncation for all moments with either p or j larger than `pmax` or `jmax`, respectively. \
+  `max_degree` sets to zero all moments of degree larger than `dmax`.
+* `dmax`(integer)- Used in the `max_degree` truncation. If `dmax`=-1, the max degree is set automatically to the maximal degree where all moments of this degree can be evolved, e.g. for a set (P,J)=(2,1), the maximal degree is D=2 because not all D=>3 moments are present in the (2,1) set, e.g. (2,1) is here but (3,0) is not. This closure is born from a symmetry argument but its impact is still an open question.
+* `nonlinear_closure` (string)- sets the upper bound Nmax on the sum over n in the nonlinear term of the moment hierarchy. \
+  `truncation` truncates the FLR sum to `nmax` for the term Sapj.\
+  `anti_laguerre_aliasing` sets Nmax = J-j all the time.\
+  It is recommended to start all nonlinear simulations with `NL_CLOS = 0` and increase it once a steady state is reached. Higher `NL_CLOS` imply higher frequency dynamics which can be hard to resolve and can create numerical instabilities.
+* `nmax`(integer)- truncate the nonlinear sum manually if `nonlinear_closure` is set to `truncation`. If `nmax` is set to -1, the sum is maximized, i.e. `nmax` = min(nmax,J-j)
 
-COLLISION_PAR contains the parameters related to the collision model. It is read in the [collision module](Sources/collision).
+#### Species
+The `SPECIES` namelist contains the parameters of a species to evolve in the simulation. One can add multiple instances of `SPECIES`, the code will read the `Na` first in the input file.
+&SPECIES
+* `name_` (string)- name of the species
+* `tau_` (float)- normalized temperature tau_= T_a/T_e.
+* `sigma_` (float)- normalized mass ratio sigma_ = m_a/m_i.
+* `q_` (float)- charge number.
+* `K_N_` (float)- background density gradient level K_N_ = L_ref/L_N. (omn in GENE)
+* `K_T_` (float)- background temperature gradient level K_T_ = L_ref/L_T. (omt in GENE)
+
+#### Collision
+
+`COLLISION` contains the parameters related to the collision model. It is read in the [collision module](Sources/collision).
 
 * `collision_model` (string)- sets the linear collision model that will be used.\
   'LB' sets the Lenhard-Bernstein model. (computed on the fly, only second order velocity diffusion)\
@@ -101,28 +113,27 @@ COLLISION_PAR contains the parameters related to the collision model. It is read
   'LR' sets the Lorentz/pitch-angle model. (needs a precomputed matrix)\
   'LD' sets the Landau/full-Coulomb model. (needs a precomputed matrix)\
   'none' runs a collisionless simulation.
-* `gyrokin_CO` (logical)- turns on or off gyrokinetic effects in the collision model.
+* `GK_CO` (logical)- turns on or off gyrokinetic effects in the collision model.
 * `interspecies` (logical)- turns on or off interpecies collisions (effective on Sugama and Coulomb operators only).
 * `mat_file` (string)- path that leads to the precomputed matrix required for all advanced collision operators. This matrix must be computed by the program `COSOlver` (Frei et al.).
 * `collision_kcut` (float)- Low pass filter to avoid using high frequency GK collision matrices that are not converged. Mostly useful for GK Coulomb matrices since their convergence is costly for large k. For a k>`collision_kcut`, the matrix at k=kcut is used. Note: setting `collision_kcut=0` is the DK limit of the GK operators and is equivalent to set `gyrokin_CO=false`.
 
-#### INITIAL_CON
+#### Initial
 
-`INTIAL_CON` regroups the settings related to the initialization. It is read in the [inital_par module](Sources/initial_par).
+`INITIAL` regroups the settings related to the initialization. It is read in the [inital_par module](Sources/initial_par).
 
-* INIT_OPT (string)- option of the initialization.\
+* INIT_OPT (string)- main option of the initialization.\
   'phi' initializes a noise in the electrostatic field and then evolve the moments according to this initial value. This method is probably the surest since it involves a fluctuation in the particle moments and not in the gyromoments.\
   'mom00' initializes the gyrocenter densities (Na00 only).\
   'allmom' intializes a noise in all gyromoments (not recommended).\
   'ppj' initializes a power law in the electrostatic potential (inspired from GENE). May be faster to reach nonlinear saturation.
-* `ACT_ON_MODE` (string)- option to activate numerical experiments that we will not detail here since they are meant for beta testing.
 * `init_background` (float)- background value for the noise initialization.
 * `init_noiselvl` (float)- fluctuation of the noise.
 * `iseed` (float)- seed for reproductibility of the initial noise.
 
-#### TIME_INTEGRATION_PAR
+#### Time integration
 
-`TIME_INTEGRATION_PAR` contains the parameters related to the numerical scheme used for time integration. It is read in the [time_integration module](/Sources/time_integration).
+`TIME_INTEGRATION` contains the parameters related to the numerical scheme used for time integration. It is read in the [time_integration module](/Sources/time_integration).
 
 * `numerical_scheme` (string)- Sets the numerical scheme for time integration. Currently the following scheme are implemented:\
   'RK2' for classical Runge-Kutta order 2.\
