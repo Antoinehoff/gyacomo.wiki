@@ -16,3 +16,10 @@ The source code is located in the `src` directory. The `local` directory contain
 #### Writing convention
 
 In this wiki, we denote by "WIP" (work in progress) any feature that is currently under development.
+
+#### Published work
+The following papers are presenting in detail the theoretical framework of the code.
+ 
+Hoffmann, A., Frei, B., & Ricci, P. (2023). Gyrokinetic simulations of plasma turbulence in a Z-pinch using a moment-based approach and advanced collision operators. Journal of Plasma Physics, 89(2), 905890214. doi:10.1017/S0022377823000284
+
+Hoffmann, A., Frei, B., & Ricci, P. (2023). Gyrokinetic moment-based simulations of the Dimits shift https://arxiv.org/abs/2308.01016
