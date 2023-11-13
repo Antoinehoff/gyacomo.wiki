@@ -1,1 +1,0 @@
-The advance field module is the core of the time integration algorithm and integrates the moments array over time.
