@@ -37,6 +37,5 @@ The source files are
 * [stepon](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/stepon)
 * [time_integration](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/time_integration)
 * [utility](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/utility)
-* [nparallel](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/nparallel) 
 
 The other files are currently unused
