@@ -1,4 +1,4 @@
-Gyacomo's source files are organized using Sources that contains structures and functions. These structures are separated mostly in a logical manner and allows to encapsulate variables and routines.
+Gyacomo's source files are organized in the `/src` directory and contains `modules` or `subroutines` Fortran structures that encapsulate variables.
 
 The source files are
 
@@ -11,16 +11,14 @@ The source files are
 * [coeff](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/coeff)
 * [collision](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/collision)
 * [control](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/control)
-* [diagnose](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/diagnose)
-* [diagnostic_par](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/diagnostic_par)
+* [diagnostics](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/diagnostics)
 * [endrun](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/endrun)
 * [fields](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/fields)
 * [fourier](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/fourier)
 * [geometry](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/geometry)
 * [ghosts](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/ghosts)
 * [grid](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/grid)
-* [inital](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/inital)
-* [initial_par](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/initial_par)
+* [initial](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/initial)
 * [lag_interp](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/lag_interp)
 * [main](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/main)
 * [memory](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/memory)
