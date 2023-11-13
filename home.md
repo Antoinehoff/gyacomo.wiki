@@ -1,4 +1,4 @@
-This is the home page of the GYACOMO code wiki. This wiki is at its earliest stage but will be filled in order to eventually become a documentation and user guide.
+This is the home page of the GYACOMO code wiki. This wiki is at its earliest stage but is already able to lead you through the complete installation of GYACOMO.
 
 #### General informations
 
