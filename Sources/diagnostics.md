@@ -5,6 +5,7 @@ The diagnostics are arranged according to their dimension (0D for time series, 3
 The variables that control which data to output and at which frequency are located in the [diagnostic_par module].
 
 #### Diagnostic initialization
+First, the parameters for the diagnostics (see variable section below) are read through `diag_par_readinputs` and are printed in the output file using `diag_par_outputinputs`.
 At the first time step, the output file is created and some operators and metrics are written in it. The initial state is also fully written.
 
 #### Periodic diagnostic
@@ -40,8 +41,3 @@ This module provides diagnostic parameters for the simulation.
 - `rstfile`: a character variable that stores the restart result file name.
 - `job2load`: an integer variable that stores the job number of the checkpoint to load. Setting it to -1 will start a new simulation.
 - `fidres, fidmsp, fidfld, fidttr, fidmom, fidggm, fidprf, fidrst`: integer file identifiers for output files.
-
-#### Subroutines
-
-- `diag_par_readinputs`: reads the input parameters.
-- `diag_par_outputinputs`: writes the input parameters to the output file.
