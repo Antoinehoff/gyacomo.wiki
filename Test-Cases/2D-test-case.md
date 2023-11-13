@@ -98,9 +98,7 @@ We can now test our implementation by going to `/testcase/zpinch-example` which 
 
 </details>
 
-_Warning : in this framework, the output does not work for the diagnostic of $`N_a^{00}`$ when using MPI (futils+mpi) but this can be avoided by setting the flag `write_Na00 = .f.` in the input file `fort_XX.90`_
-
-We create a symbolic link to our executable to simplfiy `ln -s ../../bin/gyacomo .` and run the code using
+We create a symbolic link to our executable to simplfiy `ln -s ../../bin/gyacomo23_dp gyacomo .` and run the code using
 
 ```plaintext
 mpirun -np 4 ./gyacomo 1 4 1 0 > out_00.txt &
