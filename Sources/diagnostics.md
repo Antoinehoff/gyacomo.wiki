@@ -34,7 +34,7 @@ This module provides diagnostic parameters for the simulation.
 - `write_dens`: a logical variable that determines whether to output the particle density.
 - `write_fvel`: a logical variable that determines whether to output the fluid velocity.
 - `write_temp`: a logical variable that determines whether to output the temperature.
-- `nsave_nd`: an integer variable that determines how often to save nD data. The saves will be done every `nsave_nd` steps with a modulo operation in the [diagnos subroutine](Sources/diagnose).
+- `nsave_nd`: an integer variable that determines how often to save nD data. The saves will be done every `nsave_nd` steps with a modulo operation in the diagnose subroutine.
 - `resfile`: a character variable that stores the name of the main result file. It is meant to contain the head + and ending according to the `jobnum`.
 - `resfile0`: a character variable that stores the head of the main result file name, per default "outputs".
 - `input_fname`: a character variable that stores the input file name.
