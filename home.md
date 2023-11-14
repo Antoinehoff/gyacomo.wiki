@@ -19,3 +19,7 @@ The following papers are presenting in detail the theoretical framework of the c
 Hoffmann, A., Frei, B., & Ricci, P. (2023). Gyrokinetic simulations of plasma turbulence in a Z-pinch using a moment-based approach and advanced collision operators. Journal of Plasma Physics, 89(2), 905890214. doi:10.1017/S0022377823000284
 
 Hoffmann, A., Frei, B., & Ricci, P. (2023). Gyrokinetic moment-based simulations of the Dimits shift https://arxiv.org/abs/2308.01016
+
+For the linear analysis and electromagnetic terms see
+
+Frei, B., Hoffmann, A., Ricci, P., Brunner, S., & Tecchioll, Z. (2023). Moment-based approach to the flux-tube linear gyrokinetic model. Journal of Plasma Physics, 89(4), 905890414. doi:10.1017/S0022377823000715
