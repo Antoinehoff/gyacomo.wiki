@@ -20,6 +20,6 @@ Hoffmann, A., Frei, B., & Ricci, P. (2023). Gyrokinetic simulations of plasma tu
 
 Hoffmann, A., Frei, B., & Ricci, P. (2023). Gyrokinetic moment-based simulations of the Dimits shift https://arxiv.org/abs/2308.01016
 
-For the linear analysis and electromagnetic terms see
+For the linear analysis see
 
-Frei, B., Hoffmann, A., Ricci, P., Brunner, S., & Tecchioll, Z. (2023). Moment-based approach to the flux-tube linear gyrokinetic model. Journal of Plasma Physics, 89(4), 905890414. doi:10.1017/S0022377823000715
+Frei, B., Hoffmann, A., Ricci, P., Brunner, S., & Tecchioll, Z. (2023). Moment-based approach to the flux-tube linear gyrokinetic model. Journal of Plasma Physics, 89(4), 905890414. [doi:10.1017/S0022377823000715](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/momentbased-approach-to-the-fluxtube-linear-gyrokinetic-model/573D59264DE491C3EC7614BB69B3A475)
