@@ -44,7 +44,7 @@ The `GEOMETRY` namelist includes all the magnetic equilibrium settings. It is re
 
 #### Diagnostics
 
-The `DIAGNOSTICS` namelist contains all the parameters that set the output (fields and frequency). It is read in the [diagnostic_par module](Sources/diagnostic_par).
+The `DIAGNOSTICS` namelist contains all the parameters that set the output (fields and frequency). It is read in the [diagnostic module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/diagnostics).
 
 * `nsave_0d` (integer)- period of output in number of steps of the 0D fields. 0D fields are the time traces (heat flux, particle flux)
 * `nsave_1d` (integer)- period of output in number of steps of the 1D fields. There is currently no 1D output.
@@ -82,6 +82,8 @@ The `MODEL` namelist assembles the parameters related to the physical model in u
 
 #### Closure
 
+The closure namelist is used to set the method closing the gyromoment hierarchy and the related parameters. It is read in the [closure module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/closure).
+
 * `hierarchy_closure` (string)- sets the closure model to apply. \
   `truncation` corresponds to zero truncation for all moments with either p or j larger than `pmax` or `jmax`, respectively. \
   `max_degree` sets to zero all moments of degree larger than `dmax`.
@@ -94,7 +96,7 @@ The `MODEL` namelist assembles the parameters related to the physical model in u
 
 #### Species
 
-The `SPECIES` namelist contains the parameters of a species to evolve in the simulation. One can add multiple instances of `SPECIES`. The code reads the `Na` first namelists in the input file.
+The `SPECIES` namelist contains the parameters of a species to evolve in the simulation. One can add multiple instances of `SPECIES`. It is read in the [species module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/species). The code reads the `Na` first namelists in the input file.
 
 * `name_` (string)- name of the species
 * `tau_` (float)- normalized temperature tau\_= T_a/T_e.
@@ -122,7 +124,7 @@ The `SPECIES` namelist contains the parameters of a species to evolve in the sim
 
 #### Initial
 
-`INITIAL` regroups the settings related to the initialization. It is read in the [inital_par module](Sources/initial_par).
+`INITIAL` regroups the settings related to the initialization. It is read in the [inital module](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources/initial).
 
 * INIT_OPT (string)- main option of the initialization.\
   'phi' initializes a noise in the electrostatic field and then evolves the moments according to this initial value. This method is probably the surest since it involves a fluctuation in the particle moments and not in the gyromoments.\
