@@ -1,5 +1,3 @@
-# Installation of gyacomo
-
 This is a tutorial to install Gyacomo either with intel compiler or GNU.
 
 **For spcpc machines:** You can find a complete tutorial for installing gyacomo on a spcpcXXX machine (intel compiler) [here](Installation-tutorial-for-SPC-medusa-PC).
