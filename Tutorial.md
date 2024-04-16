@@ -13,3 +13,7 @@ You can use [HomeBrew](https://brew.sh/) to install the GNU compilers, `open-mpi
 - [Installation using GNU](Tutorial/Installation-using-GNU)
  
 **Note:** You will have to remove the `-wl,--start-group` and `-wl,--end-group` commands in `gyacomo/local/make.inc`. 
+
+## Run tutorial
+Once installed, you can run the code following this tutorial
+- [Running Gyacomo tutorial](Tutorial/Running-Gyacomo-tutorial)
