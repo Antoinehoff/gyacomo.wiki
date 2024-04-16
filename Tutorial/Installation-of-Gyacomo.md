@@ -1,6 +1,6 @@
 This is a tutorial to install Gyacomo either with intel compiler or GNU.
 
-**For spcpc machines:** You can find a complete tutorial for installing gyacomo on a spcpcXXX machine (intel compiler) [here](Installation-tutorial-for-SPC-medusa-PC).
+**For spcpc machines (intel):** You can find a complete tutorial for installing gyacomo on a spcpcXXX machine [here](Tutorial/Installation-tutorial-for-SPC-medusa-PC).
 
 **For MacOS:** Use [HomeBrew](https://brew.sh/) to install the GNU compilers, `open-mpi` and `wget`. For the other libraries, you can simply follow the tutorial as for a GNU installation below. You will have to remove the `-wl,--start-group` and `-wl,--end-group` commands in `gyacomo/local/make.inc`. (This has been tested on a M2 Ventura 13.3)
 
