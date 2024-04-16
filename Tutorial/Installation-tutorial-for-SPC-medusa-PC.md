@@ -1,4 +1,3 @@
-# Installation Procedure for SPCPC (OpenSUSE)
 This tutorial helps you install Gyacomo on an SPC medusa PC, based on OpenSUSE and intel compiler. You will be guided from the cloning of the repository to the first run.
 
 ## 1. Prelude
