@@ -12,7 +12,7 @@ You can find a complete tutorial for installing gyacomo on a blank Linux distrib
 You can use [HomeBrew](https://brew.sh/) to install the GNU compilers, `open-mpi` and `wget`. For the other libraries, you can simply follow the tutorial as for a GNU installation 
 - [Installation using GNU](Tutorial/Installation-using-GNU)
  
-**Note:** You will have to remove the `-wl,--start-group` and `-wl,--end-group` commands in `gyacomo/local/make.inc`. 
+For MacOS GNU compiler, yo have to remove the `-wl,--start-group` and `-wl,--end-group` commands in `gyacomo/local/make.inc`. 
 
 ## Run tutorial
 Once installed, you can run the code following this tutorial
