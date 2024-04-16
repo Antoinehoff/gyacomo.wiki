@@ -1,4 +1,3 @@
-## Installation on a blank linux distribution with GNU
 We present in the following tutorial the installation on a blank version of Debian (in particular, it is done on a WSL 2 version on Debian, running on Windows 10).
 
 ### Required environment
