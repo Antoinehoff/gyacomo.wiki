@@ -1,5 +1,3 @@
-This is a tutorial to install Gyacomo either with intel compiler or GNU.
-
 ## Installation tutorials
 
 ### For intel (tested on SPC PC with OpenSUSE)
