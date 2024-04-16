@@ -1,10 +1,10 @@
 ## Installation tutorials
 
-### For intel (tested on SPC PC with OpenSUSE)
+### Intel compiler (tested on SPC PC with OpenSUSE)
 You can find a complete tutorial for installing gyacomo on a spcpcXXX machine 
 - [Installation tutorial for SPC medusa PC](Tutorial/Installation-tutorial-for-SPC-medusa-PC)
 
-### For GNU (tested on a Debian and WSL2 Windows 10)
+### GNU compiler (tested on a Debian and WSL2 Windows 10)
 You can find a complete tutorial for installing gyacomo on a blank Linux distribution 
 - [Installation using GNU](Tutorial/Installation-using-GNU)
 
