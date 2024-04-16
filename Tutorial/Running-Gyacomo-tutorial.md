@@ -1,5 +1,5 @@
 This tutorial provides guidance on running Gyacomo in a new installation. It is designed to be used in conjunction with the `new_prob.sh` script, providing a refresher on the basics of Gyacomo commands.
-It is meant to be followed once `sh new_prob.sh` has been run in `/gyacomo` which creates an example problem directory `/gyacomo/simulations/problem_01`. The following commands are expected to be run from the example problem directory.
+It is meant to be followed once `sh new_prob.sh` has been run in `/gyacomo` which creates an example problem directory `/gyacomo/simulations/problem_01` (see [here](Tutorial/Installation-tutorial-for-SPC-medusa-PC#5-first-run)). The following commands are expected to be run from the example problem directory.
 
 ### How to Run the Code Locally After Executing `new_prob.sh` in `/gyacomo` Directory?
 - For a single-core run, execute:
