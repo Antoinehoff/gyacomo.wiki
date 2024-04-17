@@ -127,11 +127,11 @@ for file in *.f95 ; do cp "$file" "${file%.*}.F90" ; done
 
 4.4 - We compile manually (some compilation may take ~5min).
 ```bash
-ifort fmsave.f95 -c -O3
-ifort fm.f95 -c -O3
-ifort fmzm90.f95 -c -O3
-ifort TestFM.f95 -c -O3
-ifort SampleFM.f95 -c -O3
+ifort fmsave.F90 -c -O3
+ifort fm.F90 -c -O3
+ifort fmzm90.F90 -c -O3
+ifort TestFM.F90 -c -O3
+ifort SampleFM.F90 -c -O3
 ifort fmsave.o fm.o fmzm90.o TestFM.o -o TestFM
 ifort fmsave.o fm.o fmzm90.o SampleFM.o -o SampleFM
 ```
