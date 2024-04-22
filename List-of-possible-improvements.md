@@ -5,6 +5,10 @@ Here, we list the changes that should be done in order to improve GYACOMO
 * [ ] Add and benchmark pressure effects (e.g. alpha not 0 in s-alpha)
 * [ ] Add rhostar effects
 * [ ] Take into account staggered grid in the computation of the transport when electro magnetic effects are included (see e.g. `processing_mod.F90` compute_radial_transport)
+* [ ] Add parallel momentum flux computation
+* [ ] Add electromagnetic contribution to the fluxes
+* [ ] Add Dougherty multi-species
+* [ ] Add nonlinear correction factor in ExB bckg shear (started but does not work)
 
 ### Performance improvements
 
@@ -19,3 +23,4 @@ Here, we list the changes that should be done in order to improve GYACOMO
 * [ ] Move time related variables from the `basic` module to the `time_integration` module.
 * [x] Replace ion/electron specific routines by generic ones in the Sources `processing`, `collision`, `ghosts`
 * [ ] General use of LAPACK, especially for collision matrix but also for linear par of the RHS. (this may require to combine p and j dimensions)
+* [x] Add units module to display physical quantities
