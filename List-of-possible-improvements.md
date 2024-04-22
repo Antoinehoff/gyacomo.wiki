@@ -6,9 +6,10 @@ Here, we list the changes that should be done in order to improve GYACOMO
 * [ ] Add rhostar effects
 * [ ] Take into account staggered grid in the computation of the transport when electro magnetic effects are included (see e.g. `processing_mod.F90` compute_radial_transport)
 * [ ] Add parallel momentum flux computation
-* [ ] Add electromagnetic contribution to the fluxes
+* [x] Add electromagnetic contribution to the fluxes
 * [ ] Add Dougherty multi-species
 * [ ] Add nonlinear correction factor in ExB bckg shear (started but does not work)
+* [ ] Add parallel magnetic field fluctuations
 
 ### Performance improvements
 
