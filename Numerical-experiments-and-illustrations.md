@@ -8,3 +8,6 @@ This [numerical experiment](Numerical-experiments-and-illustrations/Staggered-gr
 
 #### Gyacomo 22 vs. Gyacomo 23
 This [page](Numerical-experiments-and-illustrations/Gyacomo-23-version) shows the improvement of the code after the 2023 rewriting. In particular, it explains what was changed and compare the performances quantitatively
+
+#### Optimization of the z gradient routine
+We present [here](Numerical-experiments-and-illustrations/Optimization-of-the-z-gradient-routine) optimizations done on the parallel gradient computation routine. 
