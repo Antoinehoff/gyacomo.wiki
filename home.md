@@ -6,12 +6,13 @@ The source code is located in the `src` directory. The `local` directory contain
 
 #### Table of content
 
-- [An installation tutorial](Tutorial) of the required library and of the code compilation
-- A list of [Input parameters.](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
-- A page about the initialization available [here](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
-- A [list of the sources](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources) used in GYACOMO is also available and documentation pages per module is written progressively.
-- A [page about parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
-- A list of [possible improvements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/List-of-possible-improvements).
+- [Installation tutorial](Tutorial) of the required library and of the code compilation
+- [Input parameters](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
+- [Initialization options](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
+- [list of the sources](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources) and documentation pages per module (work in progress).
+- [Parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
+- [Possible improvements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/List-of-possible-improvements).
+- [Numerical experiments and illustrations](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Numerical-experiments-and-illustrations).
 
 ##### Citing GYACOMO
 If you use GYACOMO in your work, please cite at least the following paper: 
