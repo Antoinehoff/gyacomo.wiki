@@ -1,2 +1,12 @@
 Here is a non-exhaustive list of people who contributed indirectly to the development of the code (WIP)
-- 
+- Paolo Ricci
+- Baptiste Frei
+- Pierrick Giroud-Garampond
+- Arnas Volcokas
+- Moahan Murugappan
+- Justin Ball
+- Stefan Brunner
+- Alessandro Balestri
+- Haomin Sun
+- Ralf Makkenbach
+- ... 
