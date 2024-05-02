@@ -13,6 +13,7 @@ The source code is located in the `src` directory. The `local` directory contain
 - [Parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
 - [Possible improvements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/List-of-possible-improvements).
 - [Numerical experiments and illustrations](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Numerical-experiments-and-illustrations).
+- [Acknowledgements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Acknowledgements).
 
 ##### Citing GYACOMO
 If you use GYACOMO in your work, please cite at least the following paper: 
