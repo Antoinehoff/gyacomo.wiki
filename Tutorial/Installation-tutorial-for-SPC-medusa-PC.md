@@ -228,3 +228,5 @@ python minimal_analysis.py
 ```
 
 This will provide the time traces of heat and particle fluxes as well as the last frame of the ion gyrodensity and electrostatic potential in the outboard midplane.
+
+You can now fly on your own. Consider also checking this \[FAQ\](FAQ). 
