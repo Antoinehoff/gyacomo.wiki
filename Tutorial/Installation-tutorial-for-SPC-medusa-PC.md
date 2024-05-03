@@ -1,7 +1,7 @@
 This tutorial helps you install Gyacomo on an SPC medusa PC, based on OpenSUSE and intel compiler. You will 
 be guided from the cloning of the repository to the first run.
 
-Note: if you are lazy you can try the [auto installation script](https://gitlab.epfl.ch/ahoffman/gyacomo/-/blob/master/scripts/tutorials/spcpc_installation_auto.sh?ref_type=heads). Run it where you want Gyacomo to be installed. (It takes a few minutes)
+Note: You can also try the [auto installation script](https://gitlab.epfl.ch/ahoffman/gyacomo/-/blob/master/scripts/tutorials/spcpc_installation_auto.sh?ref_type=heads). Run it where you want Gyacomo to be installed. (It takes a few minutes)
 
 ## 1\. Prelude
 
