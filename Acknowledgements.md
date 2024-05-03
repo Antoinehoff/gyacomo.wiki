@@ -2,6 +2,7 @@ Here is a non-exhaustive list of people who contributed indirectly to the develo
 - Paolo Ricci
 - Baptiste Frei
 - Pierrick Giroud-Garampond
+- Louis Stenger
 - Arnas Volcokas
 - Moahan Murugappan
 - Justin Ball
