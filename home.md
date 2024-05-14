@@ -4,6 +4,8 @@ This is the home page of the GYACOMO code wiki. This wiki is at its earliest sta
 
 The source code is located in the `src` directory. The `local` directory contains `dirs.inc` and `make.inc` that contains contextual information (directories, location of libraries etc.) for the `Makefile` to work. The `matlab` directory serves as a personal archive and storage for post-processing scripts and is not the object of this wiki. It is not necessary to have Matlab installed to use GYACOMO. The output of the code is in HDF5 format and can be read with Python scripts as well.
 
+You can find the slides of a tutorial session in this [Google Drive](https://drive.google.com/drive/folders/1IHyEDjO3b75cFflb6VGZsiBtIlcsKNao).
+
 #### Table of content
 
 - [Installation tutorial](Tutorial) of the required library and of the code compilation
