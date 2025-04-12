@@ -6,17 +6,6 @@ The source code is located in the `src` directory. The `local` directory contain
 
 You can find the slides of a tutorial session in this [Google Drive](https://drive.google.com/drive/folders/1IHyEDjO3b75cFflb6VGZsiBtIlcsKNao).
 
-#### Table of content
-
-- [Installation tutorial](Tutorial) of the required library and of the code compilation
-- [Input parameters](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Input-parameters)
-- [Initialization options](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Initialization).
-- [list of the sources](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Sources) and documentation pages per module (work in progress).
-- [Parallel boundary conditions](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Parallel-boundary-conditions) for sheared flux tube.
-- [Possible improvements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/List-of-possible-improvements).
-- [Numerical experiments and illustrations](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Numerical-experiments-and-illustrations).
-- [Acknowledgements](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Acknowledgements).
-
 ##### Citing Gyacomo
 
 If you use Gyacomo in your work, **please** **cite at least the following paper**:
