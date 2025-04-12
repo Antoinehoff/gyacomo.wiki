@@ -21,25 +21,11 @@ For additional resources, you can access the slides from a tutorial session here
 
 ## Citing Gyacomo
 
-If you use Gyacomo in your research, **please cite the following paper**:
+If you use Gyacomo in your research, please cite the following paper **at least**:
 
 - **Hoffmann, A.C.D., Frei, B.J., & Ricci, P. (2023)**  
   *Gyrokinetic moment-based simulations of the Dimits shift.*  
   Journal of Plasma Physics, 89(6), 905890611.  
   [doi:10.1017/S0022377823001320](https://doi.org/10.1017/S0022377823001320)
 
-### Additional References
-
-For results and applications involving **kinetic electrons in a simplified geometry**, please refer to:  
-
-- **Hoffmann, A.C.D., Frei, B.J., & Ricci, P. (2023)**  
-  *Gyrokinetic simulations of plasma turbulence in a Z-pinch using a moment-based approach and advanced collision operators.*  
-  Journal of Plasma Physics, 89(2), 905890214.  
-  [doi:10.1017/S0022377823000284](https://doi.org/10.1017/S0022377823000284)
-
-For details on the **linear analysis of the GM approach**, see:  
-
-- **Frei, B.J., Hoffmann, A.C.D., Ricci, P., Brunner, S., & Tecchioll, Z. (2023)**  
-  *Moment-based approach to the flux-tube linear gyrokinetic model.*  
-  Journal of Plasma Physics, 89(4), 905890414.  
-  [doi:10.1017/S0022377823000715](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/momentbased-approach-to-the-fluxtube-linear-gyrokinetic-model/573D59264DE491C3EC7614BB69B3A475)
+Additional references can be found [here](publications).
