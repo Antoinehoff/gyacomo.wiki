@@ -1,0 +1,23 @@
+If you use or mention **Gyacomo** in your work, please cite the following reference:
+
+- Hoffmann, A.C.D., Frei, B.J. & Ricci, P. (2023). *Gyrokinetic moment-based simulations of the Dimits shift.* J. Plasma Phys. 89(6), 905890611.  
+  [doi:10.1017/S0022377823001320](https://doi.org/10.1017/S0022377823001320)
+
+Publications:
+
+- Hoffmann, A.C.D., Frei, B.J. & Ricci, P. (2023). *Gyrokinetic simulations of plasma turbulence in a Z-pinch using a moment-based approach and advanced collision operators.* J. Plasma Phys. 89(2), 905890214.  
+  [doi:10.1017/S0022377823000284](https://doi.org/10.1017/S0022377823000284)
+
+- Hoffmann, A.C.D., Frei, B.J. & Ricci, P. (2023). *Gyrokinetic moment-based simulations of the Dimits shift.* J. Plasma Phys. 89(6), 905890611.  
+  [doi:10.1017/S0022377823001320](https://doi.org/10.1017/S0022377823001320)
+
+- Frei, B.J. (2023). *A Gyrokinetic Moment Model of the Plasma Boundary in Fusion Devices.* EPFL, Lausanne.   
+  [doi:10.5075/epfl-thesis-9960](https://doi.org/10.5075/epfl-thesis-9960)
+
+- Hoffmann, A.C.D., Frei, B., Giroud-Garampon, P., & Ricci, P. (2024). *A gyrokinetic moment-based approach for multi-scale multi-fidelity turbulence simulations*. [Computational Challenges and Optimization in Kinetic Plasma Physics](https://www.imsi.institute/computational-challenges-and-optimization-in-kinetic-plasma-physics-poster-session/), Institute for Mathematical Science and Statistics Innovation, Chicago, IL.
+
+- Hoffmann, A.C.D., Balestri, A., & Ricci, P. (2025). *Investigation of triangularity effects on tokamak edge turbulence through multi-fidelity gyrokinetic simulations.* Plasma Phys. Control. Fusion 67 015031.   
+  [doi:10.1088/1361-6587/ad9e6f](https://iopscience.iop.org/article/10.1088/1361-6587/ad9e6f)
+
+- Hoffmann, A.C.D. (2025). *Nonlinear Simulation of Plasma Turbulence Using a Gyrokinetic Moment-Based Approach.* EPFL, Lausanne, 2024.   
+[doi:10.5075/epfl-thesis-10651](https://doi.org/10.5075/epfl-thesis-10651)
