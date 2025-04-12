@@ -1,6 +1,7 @@
-# Publications
-
 ## Using the Gyacomo Code
+- **Mackenbach, R.J.J., Helander, P., Goodman, A., Proll, J.H.E., Sun, H., Balestri, A., Hoffmann, A.C.D.**  
+  *On the curvature-driven ion-temperature-gradient instability and its available energy*, _manuscript available soon_.
+
 
 - **Hoffmann, A.C.D. (2025)**  
   *Nonlinear Simulation of Plasma Turbulence Using a Gyrokinetic Moment-Based Approach.* EPFL, Lausanne, 2024.  
