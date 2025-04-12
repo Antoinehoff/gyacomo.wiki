@@ -16,4 +16,4 @@ This subroutine performs the SVD computation on a (ky,pj) 2D slice of the moment
 
 This subroutine tests the SVD computation by comparing the computed singular values and basis matrices with reference values. It takes no arguments. The subroutine performs various tests, such as checking the accuracy of the computed results and comparing them with reference values, and prints the test results to the standard output.
 
-Note: this module has for only purpose to test DLRA application to GK systems and is not meant to generate extensive results nor improve the performance (see [Test of singular values filtering](https://gitlab.epfl.ch/ahoffman/gyacomo/-/wikis/Numerical-experiments-and-illustrations/Singular-values-filtering))
+Note: this module has for only purpose to test DLRA application to GK systems and is not meant to generate extensive results nor improve the performance (see [Test of singular values filtering](Singular-values-filtering))
