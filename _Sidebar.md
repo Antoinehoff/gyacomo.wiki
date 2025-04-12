@@ -5,4 +5,6 @@
 - [Input parameters](Input-parameters)
 - [Parallel boundary conditions](parallel-boundary-conditions)
 - [List of the source files](sources)
-- [Acknowledgements](Acknowledgements).
+- [Publications](publications)
+- [Acknowledgements](Acknowledgements)
+
