@@ -30,7 +30,7 @@ Here are the input and job script files for running a cyclone base case with kin
   nrun       = 99999999 ! number of time step to perform
   dt         = 0.001    ! time step (not adaptive)
   tmax       = 100      ! maximal time [c_s/R]
-  maxruntime = 72000    ! maximal wallclock runtime [sec]
+  maxruntime = 1800    ! maximal wallclock runtime [sec]
   job2load   = -1       ! index of the previous run to restart (-1:start a new run)
 /
 &GRID
@@ -162,7 +162,7 @@ Here are the files for an entropy mode simulation.
   nrun       = 99999999 ! number of time step to perform
   dt         = 0.01     ! time step (not adaptive)
   tmax       = 100       ! maximal time [c_s/R]
-  maxruntime = 72000    ! maximal wallclock runtime [sec]
+  maxruntime = 1800    ! maximal wallclock runtime [sec]
   job2load   = -1       ! index of the previous run to restart (-1:start a new run)
 /
 &GRID
