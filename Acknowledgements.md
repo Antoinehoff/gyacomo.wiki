@@ -1,6 +1,7 @@
-Here is a non-exhaustive list of people who contributed indirectly to the development of the code (WIP)
+Here is a non-exhaustive list of people who contributed indirectly to the development of the code
 - Paolo Ricci
 - Baptiste Frei
+- Emmanuel Lanti
 - Pierrick Giroud-Garampond
 - Louis Stenger
 - Arnas Volcokas
@@ -10,4 +11,3 @@ Here is a non-exhaustive list of people who contributed indirectly to the develo
 - Alessandro Balestri
 - Haomin Sun
 - Ralf Makkenbach
-- ... 
