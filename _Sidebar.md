@@ -1,4 +1,4 @@
-- [Home](Gyacomo-wiki)
+- [Home](Home)
 - [Installation tutorial](tutorial)
 - [Running Gyacomo](running-gyacomo-tutorial)
 - [Sources](sources)
