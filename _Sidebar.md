@@ -1,6 +1,5 @@
 - [Home](Home)
 - [Tutorials](tutorials)
-- [Running Gyacomo](running-gyacomo-tutorial)
 - [Sources](sources)
 - [Numerical-experiments-and-illustrations](Numerical-experiments-and-illustrations)
 - [List of possible improvements](List-of-possible-improvements)
