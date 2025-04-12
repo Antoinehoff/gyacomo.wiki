@@ -6,7 +6,7 @@ In this experiment, we aim to test the robustness of the results obtained with G
 
 ### Algorithm
 
-The new [DLRA module](Sources/DLRA) contains the necessary routines to perform an SVD and its inverse. Its main purpose is to filter the moments singular values (SV) for each z, x, and a point using the following procedure:
+The new [DLRA module](DLRA) contains the necessary routines to perform an SVD and its inverse. Its main purpose is to filter the moments singular values (SV) for each z, x, and a point using the following procedure:
 
 1. Build a local slice $`A`$ from the full moment array at points `z`, `x`, and `a`. The slice is made 2D by compressing the Hermite and Laguerre dimensions, i.e. dim$`(A)=N_{ky}\times(N_p*N_j)`$.
 2. Perform the SVD of $`A`$ using LAPACK `ZGESVD`, i.e. $`A=USV^T`$.
