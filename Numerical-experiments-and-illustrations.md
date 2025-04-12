@@ -23,5 +23,3 @@ This page groups various experiments conducted with the **Gyacomo** code to illu
 - This [page](Optimization-of-the-z-gradient-routine) presents the optimizations applied to the **parallel gradient computation routine** in the `$z$` direction.
 
 ---
-
-This improved structure enhances readability, ensuring users can easily navigate and understand the key features and experiments associated with the **Gyacomo** code. Let me know if further refinements are needed!
