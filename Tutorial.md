@@ -2,7 +2,7 @@
 
 ### Intel compiler (tested on SPC PC with OpenSUSE)
 You can find a complete tutorial for installing gyacomo on a spcpcXXX machine 
-- [Installation tutorial for SPC medusa PC](Tutorial/Installation-tutorial-for-SPC-medusa-PC)
+- [Installation tutorial for SPC medusa PC](Installation-tutorial-for-SPC-medusa-PC)
 
 ### GNU compiler (tested on a Debian and WSL2 Windows 10)
 You can find a complete tutorial for installing gyacomo on a blank Linux distribution 
@@ -16,4 +16,4 @@ For MacOS GNU compiler, yo have to remove the `-wl,--start-group` and `-wl,--end
 
 ## Run tutorial
 Once installed, you can run the code following this tutorial
-- [Running Gyacomo tutorial](Tutorial/Running-Gyacomo-tutorial)
+- [Running Gyacomo tutorial](Running-Gyacomo-tutorial)
