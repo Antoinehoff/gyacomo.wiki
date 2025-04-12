@@ -8,13 +8,6 @@ This page groups various experiments conducted with the **Gyacomo** code to illu
 - This [page](Singular-values-filtering) examines the **singular value spectrum** in Z-pinch turbulence simulations using the [DLRA module](Sources/DLRA).  
 - It demonstrates the effect of filtering the lowest singular value at each time step using **SVD from LAPACK**, and its impact on turbulence.
 
-### Parallel Spatial Diffusion and Staggered Grid
-- This [page](Staggered-grid) highlights the benefits of utilizing a **staggered grid** in `$z$`, the spatial direction aligned with the magnetic field.  
-- The comparison is performed using **basic CBC simulations** (run with `sh new_prob.sh`) by analyzing the effect of:  
-  - No diffusion  
-  - Numerical diffusion  
-  - Staggered grid representation in the `$z$` direction.
-
 ---
 
 ## Performance Analysis and Optimization
