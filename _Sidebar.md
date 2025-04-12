@@ -1,4 +1,4 @@
 - [Home](Home)
-- [Installation tutorial](tutorial)
+- [Tutorials](tutorials)
 - [Running Gyacomo](running-gyacomo-tutorial)
 - [Sources](sources)
