@@ -1,5 +1,5 @@
 ## Using the Gyacomo Code
-- **Mackenbach, R.J.J., Helander, P., Goodman, A., Proll, J.H.E., Sun, H., Balestri, A., Hoffmann, A.C.D.**  
+- **Mackenbach, R.J.J., Helander, P., Goodman, A., Proll, J.H.E., Sun, H., Balestri, A., & Hoffmann, A.C.D.**  
   *On the curvature-driven ion-temperature-gradient instability and its available energy*, _manuscript available soon_.
 
 
