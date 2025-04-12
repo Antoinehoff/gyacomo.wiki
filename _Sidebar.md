@@ -6,5 +6,6 @@
 - [Parallel boundary conditions](parallel-boundary-conditions)
 - [List of the source files](sources)
 - [Publications](publications)
+- [Additional ressources](additional-ressources)
 - [Acknowledgements](Acknowledgements)
 
