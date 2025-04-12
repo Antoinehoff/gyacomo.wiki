@@ -14,3 +14,14 @@
 
 - Hoffmann, A.C.D., Frei, B.J. & Ricci, P. (2023). *Gyrokinetic simulations of plasma turbulence in a Z-pinch using a moment-based approach and advanced collision operators.* J. Plasma Phys. 89(2), 905890214.  
   [doi:10.1017/S0022377823000284](https://doi.org/10.1017/S0022377823000284)
+
+### The following do not use the Gyacomo code but may be interesting for deepening the moment approach understanding:
+
+- **Frei, B.J., Hoffmann, A.C.D., Ricci, P., Brunner, S., & Tecchioll, Z. (2023)**  
+  *Moment-based approach to the flux-tube linear gyrokinetic model.*  
+  Journal of Plasma Physics, 89(4), 905890414.  
+  [doi:10.1017/S0022377823000715](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/momentbased-approach-to-the-fluxtube-linear-gyrokinetic-model/573D59264DE491C3EC7614BB69B3A475)
+
+- Frei BJ, Jorge R, Ricci P. A gyrokinetic model for the plasma periphery of tokamak devices. Journal of Plasma Physics. 2020;86(2):905860205. doi:10.1017/S0022377820000100
+
+- Jorge R, Ricci P, Loureiro NF. A drift-kinetic analytical model for scrape-off layer plasma dynamics at arbitrary collisionality. Journal of Plasma Physics. 2017;83(6):905830606. doi:10.1017/S002237781700085X
