@@ -1,10 +1,3 @@
-If you use or mention **Gyacomo** in your work, please cite _at least_ the following reference:
-
-- Hoffmann, A.C.D., Frei, B.J. & Ricci, P. (2023). *Gyrokinetic moment-based simulations of the Dimits shift.* J. Plasma Phys. 89(6), 905890611.  
-  [doi:10.1017/S0022377823001320](https://doi.org/10.1017/S0022377823001320)
-
-Publications:
-
 - Hoffmann, A.C.D., Frei, B.J. & Ricci, P. (2023). *Gyrokinetic simulations of plasma turbulence in a Z-pinch using a moment-based approach and advanced collision operators.* J. Plasma Phys. 89(2), 905890214.  
   [doi:10.1017/S0022377823000284](https://doi.org/10.1017/S0022377823000284)
 
