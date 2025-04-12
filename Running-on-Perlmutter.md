@@ -157,7 +157,7 @@ Here are the files for an entropy mode simulation.
 <details>
   <summary>params.in</summary>
 
-'''
+```
 &BASIC
   nrun       = 99999999 ! number of time step to perform
   dt         = 0.01     ! time step (not adaptive)
@@ -248,8 +248,7 @@ Here are the files for an entropy mode simulation.
 &TIME_INTEGRATION
   numerical_scheme = 'RK4' ! numerical scheme for time integration (RK2,3,4 etc.)
 /
-
-'''
+```
 
 </details>
 
