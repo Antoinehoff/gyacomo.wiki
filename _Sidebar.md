@@ -2,3 +2,4 @@
 - [Tutorials](tutorials)
 - [Running Gyacomo](running-gyacomo-tutorial)
 - [Sources](sources)
+- [List of possible improvements](List-of-possible-improvements)
