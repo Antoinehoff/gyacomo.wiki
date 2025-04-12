@@ -1,5 +1,8 @@
 - [Home](Home)
 - [Tutorials](tutorials)
-- [Sources](sources)
 - [Numerical-experiments-and-illustrations](Numerical-experiments-and-illustrations)
 - [List of possible improvements](List-of-possible-improvements)
+- [Input parameters](Input-parameters)
+- [Parallel boundary conditions](parallel-boundary-conditions)
+- [List of the source files](sources)
+- [Acknowledgements](Acknowledgements).
